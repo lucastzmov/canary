@@ -43,6 +43,10 @@ function MonsterType:generateLootRoll(config, resultTable, player)
 
 		local dynamicFactor = factor * (math.random(95, 105) / 100)
 		local adjustedChance = chance * dynamicFactor
+		if chance >= MAX_LOOTCHANCE then
+			-- a guaranteed drop must not fail because of the +-5% variation (getLootRandom can return MAX_LOOTCHANCE)
+			adjustedChance = (MAX_LOOTCHANCE + 1) * factor
+		end
 		-- Boss Difficulty System: fator por item (pity das pecas Moonsilver)
 		if config.itemFactors and config.itemFactors[item.itemId] then
 			adjustedChance = adjustedChance * config.itemFactors[item.itemId]
