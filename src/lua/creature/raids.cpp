@@ -138,7 +138,7 @@ void Raids::checkRaids() {
 			}
 			if (now >= (getLastRaidEnd() + raid->getMargin())) {
 				const auto roll = static_cast<uint32_t>(uniform_random(0, MAX_RAND_RANGE));
-				const auto required = static_cast<uint32_t>(MAX_RAND_RANGE * raid->getInterval()) / CHECK_RAIDS_INTERVAL;
+				const auto required = static_cast<uint64_t>(MAX_RAND_RANGE) * CHECK_RAIDS_INTERVAL / raid->getInterval();
 				const auto shouldStart = required >= roll;
 				if (shouldStart) {
 					plannedRaids.push_back({ raid, now + RAID_NOTICE_TIME });
