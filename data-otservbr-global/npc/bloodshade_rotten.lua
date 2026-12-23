@@ -35,6 +35,10 @@ npcType.onDisappear = function(npc, creature)
 	npcHandler:onDisappear(npc, creature)
 end
 
+npcType.onCloseChannel = function(npc, creature)
+	npcHandler:onCloseChannel(npc, creature)
+end
+
 npcType.onMove = function(npc, creature, fromPosition, toPosition)
 	npcHandler:onMove(npc, creature, fromPosition, toPosition)
 end
@@ -49,6 +53,10 @@ local function creatureSayCallback(npc, creature, type, message)
 
 	if not npcHandler:checkInteraction(npc, creature) then
 		return false
+	end
+
+	if RottenBlood.onSayToBloodshade(npcHandler, npc, player, message:lower()) then
+		return true
 	end
 
 	local access = player:kv():scoped("rotten-blood-quest"):get("access") or 0
