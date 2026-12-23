@@ -54,7 +54,7 @@ function EncounterStage:autoAdvance(config)
 			if originalTick then
 				originalTick()
 			end
-			if delayElapsed and self.encounter:countMonsters() == 0 then
+			if delayElapsed and self.encounter:countEnemies() == 0 then
 				self.encounter:nextStage()
 			end
 		end
@@ -263,6 +263,19 @@ end
 ---@return number The number of monsters with the given name
 function Encounter:countMonsters(name)
 	return self:getZone():countMonsters(name)
+end
+
+--Counts the monsters in the encounter zone that do not belong to a player
+---@return number The number of monsters, without the summons of players
+function Encounter:countEnemies()
+	local count = 0
+	for _, monster in ipairs(self:getZone():getMonsters()) do
+		local master = monster:getMaster()
+		if not master or not master:isPlayer() then
+			count = count + 1
+		end
+	end
+	return count
 end
 
 ---Counts the number of players in the encounter zone

@@ -12,7 +12,7 @@ local function createEncounter(monsters)
 			self.delayCallback = callback
 			self.delay = delay
 		end,
-		countMonsters = function(self)
+		countEnemies = function(self)
 			return self.monsters
 		end,
 		nextStage = function(self)
@@ -62,5 +62,36 @@ timedStage:autoAdvance(100)
 timedStage.start()
 timedEncounter.delayCallback()
 assert(timedEncounter.advances == 1, "timer-only stages must retain their behavior")
+
+local function createMonster(master)
+	return {
+		getMaster = function()
+			return master
+		end,
+	}
+end
+local playerMaster = {
+	isPlayer = function()
+		return true
+	end,
+}
+local monsterMaster = {
+	isPlayer = function()
+		return false
+	end,
+}
+local zoneMonsters = { createMonster(playerMaster) }
+local zoneEncounter = {
+	getZone = function()
+		return {
+			getMonsters = function()
+				return zoneMonsters
+			end,
+		}
+	end,
+}
+assert(Encounter.countEnemies(zoneEncounter) == 0, "the summon of a player must not hold the stage")
+zoneMonsters = { createMonster(playerMaster), createMonster(nil), createMonster(monsterMaster) }
+assert(Encounter.countEnemies(zoneEncounter) == 2, "monsters and their own summons must hold the stage")
 
 print("Encounter auto-advance regression tests passed")
