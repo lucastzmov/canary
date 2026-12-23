@@ -414,6 +414,19 @@ TEST_F(ConnectionWriteDiagnosticsTest, CompletionRetainsNextMessageDuringPrepara
 	EXPECT_FALSE(error);
 }
 
+TEST_F(ConnectionWriteDiagnosticsTest, FullSendQueueForcesClose) {
+	const auto protocol = useQueuedProtocol();
+	for (size_t index = 0; index < CONNECTION_MAX_QUEUED_MESSAGES; ++index) {
+		queuePublicSend();
+	}
+	EXPECT_TRUE(socketOpen());
+	queuePublicSend();
+	EXPECT_FALSE(socketOpen());
+	runQueuedWork();
+	EXPECT_EQ(0, protocol->preparedMessages);
+	expectDrained();
+}
+
 TEST_F(ConnectionWriteDiagnosticsTest, ProxyReadErrorSurvivesCancellation) {
 	expectProxyReadErrorRetained();
 }

@@ -20,6 +20,10 @@
 
 static constexpr int32_t CONNECTION_WRITE_TIMEOUT = 30;
 static constexpr int32_t CONNECTION_READ_TIMEOUT = 30;
+// Seconds a gracefully closed connection has to deliver what is still queued
+static constexpr int32_t CONNECTION_CLOSE_TIMEOUT = 10;
+// Each queued message owns a buffer of about 64 KiB, so this bounds a connection to about 32 MiB
+static constexpr size_t CONNECTION_MAX_QUEUED_MESSAGES = 512;
 
 class Protocol;
 using Protocol_ptr = std::shared_ptr<Protocol>;
@@ -116,6 +120,7 @@ private:
 	asio::high_resolution_timer readTimer;
 	asio::high_resolution_timer writeTimer;
 	asio::high_resolution_timer protocolReleaseRetryTimer;
+	asio::high_resolution_timer closeTimer;
 
 	std::recursive_mutex connectionLock;
 

@@ -101,6 +101,7 @@ Connection::Connection(asio::io_service &initIoService, ConstServicePort_ptr ini
 	readTimer(initIoService),
 	writeTimer(initIoService),
 	protocolReleaseRetryTimer(initIoService),
+	closeTimer(initIoService),
 	service_port(std::move(initservicePort)),
 	transportCodec(&TransportCodecs::rawClientFirst()),
 	socket(initIoService), m_msg(),
@@ -131,7 +132,12 @@ void Connection::close(bool force, const std::source_location &source) {
 
 	if (messageQueue.empty() || force) {
 		closeSocket();
+		return;
 	}
+
+	// A peer that reads slowly keeps every write alive, so the whole delivery needs its own deadline.
+	closeTimer.expires_from_now(std::chrono::seconds(CONNECTION_CLOSE_TIMEOUT));
+	closeTimer.async_wait([self = std::weak_ptr<Connection>(shared_from_this())](const std::error_code &error) { Connection::handleTimeout(self, error); });
 }
 
 void Connection::dispatchProtocolRelease() {
@@ -181,6 +187,7 @@ void Connection::closeSocket() {
 	try {
 		readTimer.cancel();
 		writeTimer.cancel();
+		closeTimer.cancel();
 		socket.cancel();
 
 		std::error_code error;
@@ -416,6 +423,13 @@ void Connection::resumeWork() {
 void Connection::send(const OutputMessage_ptr &outputMessage) {
 	std::scoped_lock lock(connectionLock);
 	if (connectionState == CONNECTION_STATE_CLOSED) {
+		return;
+	}
+
+	if (messageQueue.size() >= CONNECTION_MAX_QUEUED_MESSAGES) {
+		// Do not clear the queue here: a write in progress still uses the buffer of the first message.
+		g_logger().warn("[Connection::send] - Connection {} ({}:{}) is not reading its data, closing it with {} queued messages.", connectionId, remoteAddress, remotePort, messageQueue.size());
+		close(FORCE_CLOSE);
 		return;
 	}
 
