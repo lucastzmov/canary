@@ -393,6 +393,11 @@ void Weapon::onUsedWeapon(const std::shared_ptr<Player> &player, const std::shar
 		}
 	}
 
+	// Wands and rods generate mana with each attack since the update 15.25
+	if (manaGain != 0) {
+		player->changeMana(static_cast<int32_t>(manaGain));
+	}
+
 	const uint32_t healthCost = getHealthCost(player);
 	if (healthCost != 0) {
 		player->changeHealth(-static_cast<int32_t>(healthCost));

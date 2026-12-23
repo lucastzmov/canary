@@ -3409,6 +3409,10 @@ void PlayerWheel::checkGiftOfLife() {
 	m_player.sendTextMessage(MESSAGE_EVENT_ADVANCE, "That was close! Fortunately, your were saved by the Gift of Life.");
 	g_game().addMagicEffect(m_player.getPosition(), CONST_ME_WATER_DROP);
 	g_game().combatChangeHealth(m_player.getPlayer(), m_player.getPlayer(), giftDamage);
+	// Since the update 15.25 it also recovers the same percentage of the maximum mana
+	CombatDamage giftMana;
+	giftMana.primary.value = static_cast<int32_t>((static_cast<int64_t>(m_player.getMaxMana()) * getGiftOfLifeValue()) / 100);
+	g_game().combatChangeMana(nullptr, m_player.getPlayer(), giftMana);
 	// Condition cooldown reduction
 	constexpr uint16_t reductionTimer = 60000;
 	reduceAllSpellsCooldownTimer(reductionTimer);

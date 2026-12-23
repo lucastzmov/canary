@@ -8477,6 +8477,20 @@ namespace {
 		return monk->wheel().getInstant(WheelInstant_t::GUIDING_PRESENCE) && monk->hasCondition(CONDITION_INFIGHT);
 	}
 
+	// The Way of the Monk: each shrine visited gives the Monk 2% less damage from melee automatic attacks, up to 20%.
+	// The storage keeps the number of the next shrine, so it is 11 after the ten shrines.
+	double getMonkShrineReduction(const std::shared_ptr<Player> &player, const std::shared_ptr<Creature> &attacker, CombatOrigin origin) {
+		if (!player || !attacker || (origin != ORIGIN_MELEE && origin != ORIGIN_FIST) || player->getPlayerVocationEnum() != VOCATION_MONK_CIP) {
+			return 0;
+		}
+		// the automatic attacks of wands and rods also have the melee origin
+		if (!Position::areInRange<1, 1>(attacker->getPosition(), player->getPosition())) {
+			return 0;
+		}
+		const int32_t shrines = player->getStorageValue(STORAGEVALUE_WAY_OF_THE_MONK_SHRINES_COUNT) - 1;
+		return std::clamp<int32_t>(shrines, 0, 10) * 2.0;
+	}
+
 	// The Virtue of a Monk gives a bonus to the nearby party members, one for each vocation, and Guiding Presence makes it
 	// 33% higher. The Monk gets the bonus of every vocation present in the nearby party, but only while serene.
 	// Returns the percentage of the bonus of the given vocation for this player.
@@ -8657,7 +8671,7 @@ void Game::applyManaBuffer(CombatDamage &damage, const std::shared_ptr<Creature>
 
 	if (*manaCost > 0) {
 		targetPlayer->drainMana(attacker, static_cast<int32_t>(*manaCost));
-		addMagicEffect(targetPlayer->getPosition(), CONST_ME_LOSEENERGY);
+		addMagicEffect(targetPlayer->getPosition(), CONST_ME_BARRIER);
 
 		TextMessage message;
 		message.type = MESSAGE_DAMAGE_RECEIVED;
@@ -8898,6 +8912,7 @@ bool Game::combatChangeHealth(const std::shared_ptr<Creature> &attacker, const s
 					partyFactor *= 1.0 + getMonkPartyBonus(attackerPlayer, VOCATION_SORCERER_CIP, 6, 8) / 100.;
 				}
 			}
+			partyFactor *= 1.0 - getMonkShrineReduction(targetPlayer, attacker, damage.origin) / 100.;
 			if (partyFactor != 1.0) {
 				damage.primary.value *= partyFactor;
 				damage.secondary.value *= partyFactor;
@@ -8956,8 +8971,10 @@ bool Game::combatChangeHealth(const std::shared_ptr<Creature> &attacker, const s
 		std::stringstream ss;
 
 		if (target->hasCondition(CONDITION_MANASHIELD) && damage.primary.type != COMBAT_UNDEFINEDDAMAGE) {
-			int32_t manaDamage = std::min<int32_t>(target->getMana(), healthChange);
 			uint32_t manaShield = target->getManaShield();
+			// The Energy Ring (mana shield without capacity) spends 2 mana for each point of damage since the update 15.25
+			const int32_t manaPerDamage = targetPlayer && manaShield == 0 ? 2 : 1;
+			int32_t manaDamage = std::min<int32_t>(target->getMana() / manaPerDamage, healthChange) * manaPerDamage;
 			if (manaShield > 0) {
 				if (manaShield > manaDamage) {
 					target->setManaShield(manaShield - manaDamage);
@@ -8979,7 +8996,7 @@ bool Game::combatChangeHealth(const std::shared_ptr<Creature> &attacker, const s
 						if (healthChange == 0) {
 							return true;
 						}
-						manaDamage = std::min<int32_t>(target->getMana(), healthChange);
+						manaDamage = std::min<int32_t>(target->getMana() / manaPerDamage, healthChange) * manaPerDamage;
 					}
 				}
 
@@ -9044,7 +9061,7 @@ bool Game::combatChangeHealth(const std::shared_ptr<Creature> &attacker, const s
 					tmpPlayer->sendTextMessage(message);
 				}
 
-				damage.primary.value -= manaDamage;
+				damage.primary.value -= manaDamage / manaPerDamage;
 				if (damage.primary.value < 0) {
 					damage.secondary.value = std::max<int32_t>(0, damage.secondary.value + damage.primary.value);
 					damage.primary.value = 0;

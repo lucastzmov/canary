@@ -1189,6 +1189,8 @@ void ItemParse::createAndRegisterScript(ItemType &itemType, pugi::xml_node attri
 			weapon->setBreakChance(subValueAttribute.as_uint());
 		} else if (stringKey == "mana" && weapon) {
 			weapon->setMana(subValueAttribute.as_uint());
+		} else if (stringKey == "managain" && weapon) {
+			weapon->setManaGain(subValueAttribute.as_uint());
 		} else if (stringKey == "unproperly" && weapon) {
 			weapon->setWieldUnproperly(subValueAttribute.as_bool());
 		} else if (stringKey == "fromdamage" && weapon) {

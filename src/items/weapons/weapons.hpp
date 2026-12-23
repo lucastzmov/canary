@@ -115,6 +115,13 @@ public:
 		mana = m;
 	}
 
+	uint32_t getManaGain() const {
+		return manaGain;
+	}
+	void setManaGain(uint32_t m) {
+		manaGain = m;
+	}
+
 	uint32_t getManaPercent() const {
 		return manaPercent;
 	}
@@ -233,6 +240,7 @@ private:
 	uint32_t level = 0;
 	uint32_t magLevel = 0;
 	uint32_t mana = 0;
+	uint32_t manaGain = 0;
 	uint32_t manaPercent = 0;
 	uint32_t health = 0;
 	uint32_t healthPercent = 0;

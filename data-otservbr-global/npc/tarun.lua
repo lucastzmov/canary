@@ -146,6 +146,9 @@ npcConfig.shop = {
 	{ itemName = "tusk", clientId = 3044, sell = 100 },
 	{ itemName = "ultimate health potion", clientId = 7643, buy = 379 },
 	{ itemName = "ultimate mana potion", clientId = 23373, buy = 488 },
+	{ itemName = "superior mana potion", clientId = 53162, buy = 254 },
+	{ itemName = "distilled superior mana potion", clientId = 53163, buy = 381 },
+	{ itemName = "distilled ultimate mana potion", clientId = 53164, buy = 732 },
 	{ itemName = "ultimate spirit potion", clientId = 23374, buy = 488 },
 	{ itemName = "vial", clientId = 2874, sell = 5 },
 }

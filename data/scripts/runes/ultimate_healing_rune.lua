@@ -28,7 +28,8 @@ function rune.onCastSpell(creature, var, isHotkey)
 		return false
 	end
 
-	if Monster(var:getNumber(1073762188)) then
+	-- since the update 15.25 it can only be used on oneself
+	if var:getNumber(1073762188) ~= player:getId() then
 		player:sendCancelMessage("Sorry, not possible.")
 		player:getPosition():sendMagicEffect(CONST_ME_POFF)
 		return false

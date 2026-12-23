@@ -16,7 +16,8 @@ combat:setCallback(CALLBACK_PARAM_LEVELMAGICVALUE, "onGetFormulaValues")
 local rune = Spell("rune")
 
 function rune.onCastSpell(creature, var, isHotkey)
-	if Monster(var:getNumber(1073762188)) then
+	-- since the update 15.25 it can only be used on oneself
+	if var:getNumber(1073762188) ~= creature:getId() then
 		creature:sendCancelMessage("Sorry, not possible.")
 		creature:getPosition():sendMagicEffect(CONST_ME_POFF)
 		return false
