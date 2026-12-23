@@ -1,7 +1,6 @@
 -- Wayland Smythers (Summer Update 2026): crafts the Stellar Moonsilver weapons. In the game he is in the Radiant Ascendancy (Venore),
 -- which this map does not have, so he stands in the Thais temple. For one Stellar weapon he takes one Auric Moon Sigil and three
--- weapons of the same type, one of the Soul set, one of the Sanguine set and one of the Moonsilver set (the game asks for items
--- without tier; here the tier is not checked).
+-- weapons of the same type, one of the Soul set, one of the Sanguine set and one of the Moonsilver set without tier, as in the game.
 local internalNpcName = "Wayland Smythers"
 local npcType = Game.createNpcType(internalNpcName)
 local npcConfig = {}
@@ -77,8 +76,38 @@ local recipes = {
 	{ key = "crossbow", name = "crossbow", moonsilver = 53227, stellar = 53228, soul = 34089, sanguine = 43879, soulName = "soulpiercer", sanguineName = "sanguine crossbow" },
 }
 
+-- The first item of this id without tier, worn or in the containers of the player
+local function findWithoutTier(player, itemId)
+	for slot = CONST_SLOT_FIRST, CONST_SLOT_AMMO do
+		local slotItem = player:getSlotItem(slot)
+		if slotItem then
+			if slotItem:getId() == itemId and slotItem:getTier() == 0 then
+				return slotItem
+			end
+			if slotItem:isContainer() then
+				for _, item in ipairs(slotItem:getItems(true)) do
+					if item:getId() == itemId and item:getTier() == 0 then
+						return item
+					end
+				end
+			end
+		end
+	end
+	return nil
+end
+
+local function findWeapons(player, recipe)
+	local soul = findWithoutTier(player, recipe.soul)
+	local sanguine = findWithoutTier(player, recipe.sanguine)
+	local moonsilver = findWithoutTier(player, recipe.moonsilver)
+	if soul and sanguine and moonsilver then
+		return { soul, sanguine, moonsilver }
+	end
+	return nil
+end
+
 local function hasIngredients(player, recipe)
-	return player:getItemCount(AURIC_MOON_SIGIL) >= 1 and player:getItemCount(recipe.soul) >= 1 and player:getItemCount(recipe.sanguine) >= 1 and player:getItemCount(recipe.moonsilver) >= 1
+	return player:getItemCount(AURIC_MOON_SIGIL) >= 1 and findWeapons(player, recipe) ~= nil
 end
 
 local weaponList = {}
@@ -104,15 +133,18 @@ for _, recipe in ipairs(recipes) do
 		local stellarWeight = ItemType(recipe.stellar):getWeight()
 		return hasIngredients(player, recipe) and player:getFreeCapacity() >= stellarWeight
 	end, function(player)
-		player:removeItem(AURIC_MOON_SIGIL, 1)
-		player:removeItem(recipe.soul, 1)
-		player:removeItem(recipe.sanguine, 1)
-		player:removeItem(recipe.moonsilver, 1)
+		local weapons = findWeapons(player, recipe)
+		if not weapons or not player:removeItem(AURIC_MOON_SIGIL, 1) then
+			return
+		end
+		for _, weapon in ipairs(weapons) do
+			weapon:remove(1)
+		end
 		player:addItem(recipe.stellar, 1)
 	end)
 	node:addChildKeyword({ "yes" }, StdModule.say, {
 		npcHandler = npcHandler,
-		text = "You do not have everything with you, or you cannot carry the result. Bring the sigil and the three weapons, and make room.",
+		text = "You do not have everything with you, or you cannot carry the result. Bring the sigil and the three weapons, all without tier, and make room.",
 		reset = true,
 	})
 	node:addChildKeyword({ "" }, StdModule.say, { npcHandler = npcHandler, text = "Then come back when you are ready.", reset = true })
