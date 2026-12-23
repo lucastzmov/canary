@@ -16,7 +16,7 @@ end
 spell:name("Sharpshooter")
 spell:words("utori con")
 spell:group("support", "virtue") -- 11 is SPELLGROUP_STANCE in the official client (spells.json)
-spell:vocation("paladin;true", "royal paladin;true")
+spell:vocation("royal paladin;true")
 spell:castSound(SOUND_EFFECT_TYPE_SPELL_SHARPSHOOTER)
 spell:id(313)
 spell:cooldown(10 * 1000)

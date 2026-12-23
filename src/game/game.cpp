@@ -8634,6 +8634,41 @@ void Game::applyWheelOfDestinyEffectsToDamage(CombatDamage &damage, const std::s
 	}
 }
 
+void Game::applyManaBuffer(CombatDamage &damage, const std::shared_ptr<Creature> &attacker, const std::shared_ptr<Player> &targetPlayer) {
+	// damage without type is the one that must kill (it also ignores the magic shield)
+	if (!targetPlayer || damage.primary.type == COMBAT_UNDEFINEDDAMAGE) {
+		return;
+	}
+
+	const auto vocation = targetPlayer->getPlayerVocationEnum();
+	if (vocation != Vocation_t::VOCATION_SORCERER_CIP && vocation != Vocation_t::VOCATION_DRUID_CIP) {
+		return;
+	}
+
+	const int32_t health = targetPlayer->getHealth();
+	const int64_t totalDamage = static_cast<int64_t>(damage.primary.value) + damage.secondary.value;
+	const auto manaCost = targetPlayer->manaBuffer().absorb(totalDamage, health, targetPlayer->getMana(), targetPlayer->getMaxMana(), OTSYS_TIME());
+	if (!manaCost) {
+		return;
+	}
+
+	damage.primary.value = std::min<int32_t>(damage.primary.value, health - 1);
+	damage.secondary.value = std::min<int32_t>(damage.secondary.value, health - 1 - damage.primary.value);
+
+	if (*manaCost > 0) {
+		targetPlayer->drainMana(attacker, static_cast<int32_t>(*manaCost));
+		addMagicEffect(targetPlayer->getPosition(), CONST_ME_LOSEENERGY);
+
+		TextMessage message;
+		message.type = MESSAGE_DAMAGE_RECEIVED;
+		message.position = targetPlayer->getPosition();
+		message.primary.value = static_cast<int32_t>(*manaCost);
+		message.primary.color = TEXTCOLOR_BLUE;
+		message.text = fmt::format("You lose {} mana due to your Mana Buffer.", *manaCost);
+		targetPlayer->sendTextMessage(message);
+	}
+}
+
 int32_t Game::applyHealthChange(const CombatDamage &damage, const std::shared_ptr<Creature> &target) const {
 	int32_t targetHealth = target->getHealth();
 
@@ -9041,6 +9076,8 @@ bool Game::combatChangeHealth(const std::shared_ptr<Creature> &attacker, const s
 		// TibiaWiki "Formulae" (Imbuing > Mana Leech): o dano além da vida do alvo conta para o leech,
 		// e o bônus de dano do Prey não conta.
 		const int32_t leechDamage = std::max<int32_t>(0, damage.primary.value + damage.secondary.value - damage.leechExcludedDamage);
+
+		applyManaBuffer(damage, attacker, targetPlayer);
 
 		auto targetHealth = target->getHealth();
 		realDamage = std::min<int32_t>(targetHealth, damage.primary.value + damage.secondary.value);

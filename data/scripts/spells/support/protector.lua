@@ -16,7 +16,7 @@ end
 spell:name("Protector")
 spell:words("utamo tempo")
 spell:group("support", "virtue") -- 11 is SPELLGROUP_STANCE in the official client (spells.json)
-spell:vocation("knight;true", "elite knight;true")
+spell:vocation("elite knight;true")
 spell:castSound(SOUND_EFFECT_TYPE_SPELL_PROTECTOR)
 spell:id(132)
 spell:cooldown(2 * 1000)

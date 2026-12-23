@@ -1,5 +1,6 @@
 -- Shield Slam (15.25): hits every adjacent enemy with physical damage based on the defense of the equipped shield.
--- Base power 52. It needs a shield in the left hand.
+-- Base power 52. It needs a shield, which is always in the right hand slot.
+-- The damage is physical and has the element of the weapon (its own or imbued) in the same share as the other knight spells.
 -- Each enemy hit deals 50% less damage on its next automatic attack (melee or ranged) for up to 10 seconds.
 -- The hit is reduced by the "ShieldSlamWeaken" health change event, which every player has (see login.lua).
 local SPELL_BASE_POWER = 52
@@ -14,7 +15,7 @@ combat:setParameter(COMBAT_PARAM_BLOCKARMOR, 1)
 combat:setArea(createCombatArea(AREA_SQUARE1X1))
 
 local function equippedShield(player)
-	local item = player:getSlotItem(CONST_SLOT_LEFT)
+	local item = player:getSlotItem(CONST_SLOT_RIGHT)
 	if item and item:getType():getWeaponType() == WEAPON_SHIELD then
 		return item
 	end

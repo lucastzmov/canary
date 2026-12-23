@@ -16,7 +16,7 @@ end
 spell:name("Blood Rage")
 spell:words("utito tempo")
 spell:group("support", "virtue") -- 11 is SPELLGROUP_STANCE in the official client (spells.json)
-spell:vocation("knight;true", "elite knight;true")
+spell:vocation("elite knight;true")
 spell:castSound(SOUND_EFFECT_TYPE_SPELL_BLOOD_RAGE)
 spell:id(133)
 spell:cooldown(2 * 1000)

@@ -1,6 +1,7 @@
 -- Shield Bash (15.25): hits the target with physical damage based on the defense of the equipped shield and reduces
 -- the damage of its next automatic attack by 50% (the same weaken of Shield Slam, see shield_slam.lua). Base power 55.
--- It needs a shield in the left hand.
+-- It needs a shield, which is always in the right hand slot.
+-- The damage is physical and has the element of the weapon (its own or imbued) in the same share as the other knight spells.
 local SPELL_BASE_POWER = 55
 local WEAKEN_DURATION = 10 * 1000
 
@@ -12,7 +13,7 @@ combat:setParameter(COMBAT_PARAM_EFFECT, CONST_ME_SHIELD_SLAM)
 combat:setParameter(COMBAT_PARAM_BLOCKARMOR, 1)
 
 local function equippedShield(player)
-	local item = player:getSlotItem(CONST_SLOT_LEFT)
+	local item = player:getSlotItem(CONST_SLOT_RIGHT)
 	if item and item:getType():getWeaponType() == WEAPON_SHIELD then
 		return item
 	end

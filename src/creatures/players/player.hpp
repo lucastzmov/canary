@@ -30,6 +30,7 @@
 #include "creatures/players/components/player_title.hpp"
 #include "creatures/players/components/pvp/player_pvp.hpp"
 #include "creatures/players/components/wheel/player_wheel.hpp"
+#include "creatures/players/components/player_mana_buffer.hpp"
 #include "creatures/players/components/player_stances.hpp"
 #include "creatures/players/components/player_vip.hpp"
 #include "creatures/players/components/wheel/wheel_gems.hpp"
@@ -219,6 +220,10 @@ public:
 
 	PlayerStances &stances() {
 		return m_stances;
+	}
+
+	PlayerManaBuffer &manaBuffer() {
+		return m_manaBuffer;
 	}
 
 	/**
@@ -1853,6 +1858,7 @@ private:
 	uint8_t harmony = 0;
 	Virtue_t virtue = Virtue_t::None;
 	PlayerStances m_stances;
+	PlayerManaBuffer m_manaBuffer;
 	std::unordered_set<uint16_t> aimAtTargetSpellIds;
 	SpellAim m_spellAim;
 

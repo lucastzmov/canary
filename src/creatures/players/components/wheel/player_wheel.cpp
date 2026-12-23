@@ -3325,7 +3325,7 @@ double PlayerWheel::checkCombatMasteryTaken() const {
 	const double step = stage >= 3 ? 10.0 : (stage == 2 ? 12.0 : 14.0);
 	const double missing = 100.0 - (static_cast<double>(m_player.getHealth()) * 100.0 / static_cast<double>(m_player.getMaxHealth()));
 	double reduction = std::floor(std::max(0.0, missing) / step);
-	const auto &shield = m_player.getInventoryItem(CONST_SLOT_LEFT);
+	const auto &shield = m_player.getInventoryItem(CONST_SLOT_RIGHT);
 	if (shield && shield->getWeaponType() == WEAPON_SHIELD) {
 		reduction *= 2;
 	}
@@ -3502,7 +3502,7 @@ double PlayerWheel::checkBattleHealingBonus() const {
 	if (!getInstant("Battle Healing")) {
 		return 0;
 	}
-	const auto &shield = m_player.getInventoryItem(CONST_SLOT_LEFT);
+	const auto &shield = m_player.getInventoryItem(CONST_SLOT_RIGHT);
 	return (shield && shield->getWeaponType() == WEAPON_SHIELD) ? 20.0 : 10.0;
 }
 
@@ -4215,7 +4215,9 @@ void PlayerWheel::setGiftOfCooldown(int32_t value, bool isOnThink) {
 void PlayerWheel::decreaseGiftOfCooldown(int32_t value) {
 	const int32_t cooldown = getGiftOfCooldown() - value;
 	if (cooldown <= 0) {
-		setOnThinkTimer(WheelOnThink_t::GIFT_OF_LIFE, OTSYS_TIME() + 3600000);
+		// the cooldown must reach zero, or the perk is never ready again
+		setGiftOfCooldown(0, true);
+		sendGiftOfLifeCooldown();
 		return;
 	}
 	setOnThinkTimer(WheelOnThink_t::GIFT_OF_LIFE, OTSYS_TIME() + (value * 1000));

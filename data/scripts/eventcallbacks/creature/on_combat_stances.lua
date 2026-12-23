@@ -15,11 +15,12 @@ _G.StanceSpellContext = _G.StanceSpellContext or {}
 
 -- Rules of the stances (wiki, Stance Spells): a player has only one stance active at a time, except the sorcerers, that
 -- have one elemental and one crippling stance. The stances share the "stance" group cooldown: after one is cast, all of them
--- wait for the cooldown of that stance. The wheel and the old spells are not part of these sets.
+-- wait for the cooldown of that stance. The stances need the promotion, except the crippling ones (level 175).
+-- The wheel and the old spells are not part of these sets.
 _G.StanceGroup = _G.StanceGroup or {}
 StanceGroup.sets = {
 	{ vocation = VOCATION.BASE_ID.SORCERER, "Master of Decay", "Master of Flames", "Master of Thunder" }, -- elemental (sorcerer)
-	{ vocation = VOCATION.BASE_ID.SORCERER, "Aura of Sapped Strength", "Aura of Exposed Weakness" }, -- crippling (sorcerer)
+	{ vocation = VOCATION.BASE_ID.SORCERER, unpromoted = true, "Aura of Sapped Strength", "Aura of Exposed Weakness" }, -- crippling (sorcerer)
 	{ vocation = VOCATION.BASE_ID.DRUID, "Elemental Synthesis", "Shared Conservation" }, -- druid
 	{ vocation = VOCATION.BASE_ID.KNIGHT, "Blood Rage", "Protector" }, -- knight
 	{ vocation = VOCATION.BASE_ID.PALADIN, "Sharpshooter", "Divine Defiance" }, -- paladin
@@ -92,14 +93,16 @@ local function save(player, stances)
 	player:kv():scoped("spells"):set("stances", table.concat(names, ";"))
 end
 
--- Turns on again the stances that the player had, on login. A stance of another vocation is dropped.
+-- Turns on again the stances that the player had, on login. A stance of another vocation, or one that needs the promotion
+-- when the player has lost it, is dropped.
 function StanceGroup.restore(player)
 	local stances = {}
 	_G.ActiveStances[player:getId()] = stances
 	local vocation = player:getVocation():getBaseId()
+	local promoted = player:isPromoted()
 	for name in (player:kv():scoped("spells"):get("stances") or ""):gmatch("[^;]+") do
 		for _, set in ipairs(StanceGroup.sets) do
-			if set.vocation == vocation and table.contains(set, name) then
+			if set.vocation == vocation and (promoted or set.unpromoted) and table.contains(set, name) then
 				activate(player, stances, name)
 			end
 		end

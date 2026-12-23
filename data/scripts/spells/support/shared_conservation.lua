@@ -20,7 +20,7 @@ end
 spell:name("Shared Conservation")
 spell:words("utura sio")
 spell:group("support", "virtue") -- 11 is SPELLGROUP_STANCE in the official client (spells.json)
-spell:vocation("druid;true", "elder druid;true")
+spell:vocation("elder druid;true")
 spell:castSound(SOUND_EFFECT_TYPE_SPELL_OR_RUNE)
 spell:id(309)
 spell:cooldown(10 * 1000)
