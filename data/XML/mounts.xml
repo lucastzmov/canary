@@ -246,4 +246,8 @@
 	<mount id="244" clientid="2012" name="Green Spidey" speed="10" premium="yes" type="quest" />
 	<mount id="245" clientid="2013" name="Pink Spidey" speed="10" premium="yes" type="quest" />
 	<mount id="246" clientid="2014" name="Yellow Spidey" speed="10" premium="yes" type="quest" />
+	<mount id="247" clientid="1882" name="Battlefrazzle" speed="10" premium="no" type="quest" />
+	<mount id="248" clientid="1909" name="Ashen Coast Predator" speed="10" premium="no" type="quest" />
+	<mount id="249" clientid="1910" name="Crimson Bay Predator" speed="10" premium="no" type="quest" />
+	<mount id="250" clientid="1908" name="Tidal Seawater Predator" speed="10" premium="no" type="quest" />
 </mounts>

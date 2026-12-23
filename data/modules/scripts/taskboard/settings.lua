@@ -227,10 +227,16 @@ return function(api)
 			{ kind = 2, name = "Beastmaster (Base Outfit)", description = "Show who is in charge of the hunt.", lookType = { male = 637, female = 636 }, addon = 0, price = 100000 },
 			{ kind = 2, name = "Beastmaster (Addon 1)", description = "Spice up your outfit for long hunts.", lookType = { male = 637, female = 636 }, addon = 1, price = 35000 },
 			{ kind = 2, name = "Beastmaster (Addon 2)", description = "Spice up your outfit for long hunts.", lookType = { male = 637, female = 636 }, addon = 2, price = 35000 },
+			{ kind = 2, name = "Feral Trapper (Base Outfit)", description = "Wear the patience and the fury of the wilderness.", lookType = { male = 1907, female = 1906 }, addon = 0, price = 100000 },
+			{ kind = 2, name = "Feral Trapper (Addon 1)", description = "Wear the patience and the fury of the wilderness.", lookType = { male = 1907, female = 1906 }, addon = 1, price = 35000 },
+			{ kind = 2, name = "Feral Trapper (Addon 2)", description = "Wear the patience and the fury of the wilderness.", lookType = { male = 1907, female = 1906 }, addon = 2, price = 35000 },
 			-- kind 1 = mount: id is the look type shown, mountId the id in mounts.xml
 			{ kind = 1, id = 1281, mountId = 163, name = "Antelope (Mount)", description = "A swift companion for the hunt.", price = 145000 },
 			{ kind = 1, id = 686, mountId = 73, name = "Black Stag (Mount)", description = "A swift companion for the hunt.", price = 145000 },
 			{ kind = 1, id = 377, mountId = 10, name = "Rapid Boar (Mount)", description = "A swift companion for the hunt.", price = 145000 },
+			{ kind = 1, id = 1908, mountId = 250, name = "Tidal Seawater Predator (Mount)", description = "A swift companion for the hunt.", price = 145000 },
+			{ kind = 1, id = 1909, mountId = 248, name = "Ashen Coast Predator (Mount)", description = "A swift companion for the hunt.", price = 145000 },
+			{ kind = 1, id = 1910, mountId = 249, name = "Crimson Bay Predator (Mount)", description = "A swift companion for the hunt.", price = 145000 },
 		},
 		soulpit = {
 			-- Time to choose a creature after using the obelisk
