@@ -493,10 +493,21 @@ std::string convertIPToString(uint32_t ip) {
 	return std::string(buffer.data());
 }
 
+namespace {
+	std::tm toLocalTime(time_t time) {
+		std::tm localTime {};
+#if defined(_WIN32) || defined(_WIN64)
+		localtime_s(&localTime, &time);
+#else
+		localtime_r(&time, &localTime);
+#endif
+		return localTime;
+	}
+}
+
 std::string formatDate(time_t time) {
 	try {
-		auto tp = std::chrono::system_clock::from_time_t(time);
-		return fmt::format("{:%d/%m/%Y %H:%M:%S}", tp);
+		return fmt::format("{:%d/%m/%Y %H:%M:%S}", toLocalTime(time));
 	} catch (const std::out_of_range &exception) {
 		g_logger().error("Failed to format date with error code {}", exception.what());
 	}
@@ -505,8 +516,7 @@ std::string formatDate(time_t time) {
 
 std::string formatDateShort(time_t time) {
 	try {
-		auto tp = std::chrono::system_clock::from_time_t(time);
-		return fmt::format("{:%Y-%m-%d %X}", tp);
+		return fmt::format("{:%Y-%m-%d %X}", toLocalTime(time));
 	} catch (const std::out_of_range &exception) {
 		g_logger().error("Failed to format date short with error code {}", exception.what());
 	}
@@ -515,8 +525,7 @@ std::string formatDateShort(time_t time) {
 
 std::string formatDateTime(int64_t ms) {
 	try {
-		auto tp = std::chrono::system_clock::from_time_t(ms / 1000);
-		return fmt::format("{:%Y-%m-%d %H:%M:%S}", tp);
+		return fmt::format("{:%Y-%m-%d %H:%M:%S}", toLocalTime(ms / 1000));
 	} catch (const std::out_of_range &exception) {
 		g_logger().error("Failed to format datetime with error code {}", exception.what());
 	}

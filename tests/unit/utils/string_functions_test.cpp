@@ -9,6 +9,22 @@
 
 #include "utils/tools.hpp"
 
+TEST(FormatDateTest, PrintsLocalTimeWithoutFractionalSeconds) {
+	std::tm localTime {};
+	localTime.tm_year = 126;
+	localTime.tm_mon = 9;
+	localTime.tm_mday = 19;
+	localTime.tm_hour = 12;
+	localTime.tm_min = 41;
+	localTime.tm_sec = 46;
+	localTime.tm_isdst = -1;
+	const auto time = std::mktime(&localTime);
+
+	EXPECT_EQ("19/10/2026 12:41:46", formatDate(time));
+	EXPECT_EQ("2026-10-19 12:41:46", formatDateShort(time));
+	EXPECT_EQ("2026-10-19 12:41:46", formatDateTime(static_cast<int64_t>(time) * 1000));
+}
+
 struct ReplaceStringTestCase {
 	std::string subject;
 	std::string search;
