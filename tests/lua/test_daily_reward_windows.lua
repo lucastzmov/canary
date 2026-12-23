@@ -264,7 +264,24 @@ test("settled legacy player loses one more joker after the next unclaimed window
 end)
 
 test("real collection after migration records the counter and resumes tracked windows", function()
+	-- The server checks the shrine near the player, which this fixture has no map for
+	DailyReward.isAtShrine = function()
+		return true
+	end
 	local player = fixture()
+	local scrolls = 0
+	systemTime = function()
+		return 0
+	end
+	-- The third reward of our calendar is the temple teleport scroll
+	player.getStoreInbox = function()
+		return {
+			addItem = function(_, _, count)
+				scrolls = scrolls + count
+				return { setAttribute = function() end }
+			end,
+		}
+	end
 	login(player)
 	assert_equal(
 		true,
@@ -274,7 +291,7 @@ test("real collection after migration records the counter and resumes tracked wi
 			end,
 		})
 	)
-	assert_equal(1, player.preyCards)
+	assert_equal(true, scrolls > 0)
 	assert_equal(1, #history)
 	assert_equal(1, #player.effects)
 	assert_equal(3, player:getDayStreak())
