@@ -33,6 +33,32 @@ StanceGroup.conditions = {
 }
 StanceGroup.lastCast = StanceGroup.lastCast or {}
 
+-- Extended opcode with the spell ids of the active stances ("304,312"): the client draws the active spell border on their
+-- action buttons.
+StanceGroup.OPCODE = 231
+StanceGroup.spellIds = {
+	["Protector"] = 132,
+	["Blood Rage"] = 133,
+	["Master of Flames"] = 304,
+	["Master of Thunder"] = 305,
+	["Master of Decay"] = 306,
+	["Shared Conservation"] = 309,
+	["Aura of Sapped Strength"] = 311,
+	["Aura of Exposed Weakness"] = 312,
+	["Sharpshooter"] = 313,
+	["Divine Defiance"] = 314,
+	["Elemental Synthesis"] = 319,
+}
+
+local function sendActive(player, stances)
+	local ids = {}
+	for name in pairs(stances) do
+		ids[#ids + 1] = StanceGroup.spellIds[name]
+	end
+	table.sort(ids)
+	player:sendExtendedOpcode(StanceGroup.OPCODE, table.concat(ids, ","))
+end
+
 -- The buff of these stances: the condition is not saved with the player, so it is added again when the player enters.
 local function addBuff(player, name)
 	local subId = StanceGroup.conditions[name]
@@ -107,6 +133,7 @@ function StanceGroup.restore(player)
 			end
 		end
 	end
+	sendActive(player, stances)
 
 	-- the virtue of the monk is saved by the server, but not the fist fighting of the Virtue of Justice
 	if player:getVirtue() == Virtue_Justice then
@@ -144,6 +171,7 @@ function StanceGroup.toggle(player, name, cooldown)
 		deactivate(player, stances, name)
 	end
 	save(player, stances)
+	sendActive(player, stances)
 	player:sendTextMessage(MESSAGE_LOOK, name .. (activating and " activated." or " deactivated."))
 	return true, activating
 end

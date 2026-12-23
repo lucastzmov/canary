@@ -95,6 +95,9 @@ local function newPlayer(base, promoted, saved)
 	local active = {}
 	return stub({
 		active = active,
+		sendExtendedOpcode = function(self, _, buffer)
+			rawset(self, "sent", buffer)
+		end,
 		getId = function()
 			return 1
 		end,
@@ -126,6 +129,16 @@ test("the stances of a promoted sorcerer are restored", function()
 	StanceGroup.restore(player)
 	assert_equal(true, player.active["Master of Flames"])
 	assert_equal(true, player.active["Aura of Exposed Weakness"])
+end)
+
+test("the client receives the ids of the active stances", function()
+	local player = newPlayer(1, true, "Aura of Exposed Weakness;Master of Flames")
+	StanceGroup.restore(player)
+	assert_equal("304,312", player.sent)
+	StanceGroup.toggle(player, "Master of Thunder")
+	assert_equal("305,312", player.sent)
+	StanceGroup.toggle(player, "Master of Thunder")
+	assert_equal("312", player.sent)
 end)
 
 test("without the promotion only the crippling stance is restored", function()
