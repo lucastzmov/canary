@@ -493,6 +493,21 @@ void SpawnMonster::removeMonster(const std::shared_ptr<Monster> &monster) {
 	spawnedMonsterMap.erase(spawnMonsterId);
 }
 
+void SpawnMonster::onMonsterRemoved(const std::shared_ptr<Monster> &monster) {
+	const auto it = std::ranges::find_if(spawnedMonsterMap, [&monster](const auto &entry) {
+		return entry.second == monster;
+	});
+	if (it != spawnedMonsterMap.end()) {
+		if (const auto spawnIt = spawnMonsterMap.find(it->first); spawnIt != spawnMonsterMap.end()) {
+			spawnIt->second.lastSpawn = OTSYS_TIME();
+		}
+		spawnedMonsterMap.erase(it);
+	}
+
+	// After lastSpawn, so that the first check already finds the delay elapsed
+	startSpawnMonsterCheck();
+}
+
 void SpawnMonster::removeMonsters() {
 	++spawnGeneration;
 	spawnMonsterMap.clear();

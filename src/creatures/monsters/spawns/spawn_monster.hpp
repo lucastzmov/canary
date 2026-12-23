@@ -44,6 +44,8 @@ public:
 
 	bool addMonster(const std::string &name, const Position &pos, Direction dir, uint32_t interval, uint32_t weight = 1);
 	void removeMonster(const std::shared_ptr<Monster> &monster);
+	// Starts the respawn delay of a monster that left the game
+	void onMonsterRemoved(const std::shared_ptr<Monster> &monster);
 	void removeMonsters();
 
 	uint32_t getInterval() const {

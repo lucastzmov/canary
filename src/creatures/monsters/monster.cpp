@@ -426,7 +426,7 @@ void Monster::onRemoveCreature(const std::shared_ptr<Creature> &creature, bool i
 
 	if (creature.get() == this) {
 		if (const auto &spawn = spawnMonster.lock()) {
-			spawn->startSpawnMonsterCheck();
+			spawn->onMonsterRemoved(getMonster());
 		}
 
 		setIdle(true);
