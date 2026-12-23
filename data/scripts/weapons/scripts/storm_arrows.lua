@@ -36,6 +36,7 @@ for _, arrow in ipairs(arrows) do
 	end
 
 	combat:setCallback(CALLBACK_PARAM_SKILLVALUE, "onGetFormulaValues")
+	combat:setOrigin(ORIGIN_RANGED)
 	combat:setArea(createCombatArea(pattern))
 
 	local stormArrow = Weapon(WEAPON_AMMO)

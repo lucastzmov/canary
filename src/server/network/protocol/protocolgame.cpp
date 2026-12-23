@@ -1499,8 +1499,7 @@ void ProtocolGame::onRecvFirstMessage(NetworkMessage &msg) {
 		}
 
 		auto output = OutputMessagePool::getOutputMessage();
-		output->addByte(0x14);
-		output->addString(ss.str());
+		output->addLoginError(ss.str(), clientVersion, oldProtocol);
 		send(output);
 		[[maybe_unused]] auto eventId = scheduleProtocolTask(
 			1000, [self = getThis()] { self->disconnect(); }, "ProtocolGame::disconnect"
@@ -1561,8 +1560,7 @@ void ProtocolGame::sendLoginChallenge() {
 
 void ProtocolGame::disconnectClient(const std::string &message) const {
 	auto output = OutputMessagePool::getOutputMessage();
-	output->addByte(0x14);
-	output->addString(message);
+	output->addLoginError(message, clientVersion, oldProtocol);
 	send(output);
 	disconnect();
 }
