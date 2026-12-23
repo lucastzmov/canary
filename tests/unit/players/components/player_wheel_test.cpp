@@ -24,14 +24,14 @@ protected:
 		auto &items = Item::items.getItems();
 		originalItemsSize = items.size();
 		items.resize(std::max<size_t>(originalItemsSize, kShieldId + 1));
-		originalShield = items[kShieldId];
+		originalShield = std::exchange(items[kShieldId], ItemType {});
 		items[kShieldId].id = kShieldId;
 		items[kShieldId].weaponType = WEAPON_SHIELD;
 	}
 
 	static void TearDownTestSuite() {
 		auto &items = Item::items.getItems();
-		items[kShieldId] = originalShield;
+		items[kShieldId] = std::move(originalShield);
 		items.resize(originalItemsSize);
 		DI::setTestContainer(previousContainer);
 	}
