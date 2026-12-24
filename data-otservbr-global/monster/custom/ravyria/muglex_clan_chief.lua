@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Muglex Clan Chief")
 local monster = {}
 
--- Loot drops are estimates from public statistics and the damage is an estimate for levels 4 to 8.
+-- Loot, damage and resistances from TibiaWiki; the chances of the drops are estimates.
 -- The starter gear of each vocation comes from scripts/custom/ravyria/newhaven_quests.lua.
 
 monster.description = "Muglex Clan Chief"
@@ -68,18 +68,18 @@ monster.voices = {
 }
 
 monster.loot = {
-	{ id = 3031, chance = 100000, minCount = 10, maxCount = 50 }, -- gold coin
+	{ id = 3031, chance = 100000, maxCount = 50 }, -- gold coin
 	{ id = 266, chance = 54720, maxCount = 2 }, -- health potion
-	{ id = 268, chance = 18870, maxCount = 3 }, -- mana potion
-	{ id = 3578, chance = 24530, maxCount = 3 }, -- fish
-	{ id = 3277, chance = 16980, maxCount = 3 }, -- spear
+	{ id = 268, chance = 18870 }, -- mana potion
+	{ id = 3277, chance = 16980, maxCount = 2 }, -- spear
 	{ id = 3286, chance = 15090 }, -- mace
+	{ id = 2853, chance = 10000 }, -- bag
+	{ id = 50257, chance = 5000 }, -- plain monk robe
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -20 },
-	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_EARTHDAMAGE, minDamage = -5, maxDamage = -15, range = 5, shootEffect = CONST_ANI_SMALLEARTH, effect = CONST_ME_POISONAREA, target = true },
-	{ name = "combat", interval = 2000, chance = 10, type = COMBAT_PHYSICALDAMAGE, minDamage = 0, maxDamage = -20, range = 7, shootEffect = CONST_ANI_SMALLSTONE, target = true },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -15 },
+	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_PHYSICALDAMAGE, minDamage = 0, maxDamage = -5, range = 7, radius = 2, shootEffect = CONST_ANI_EXPLOSION, effect = CONST_ME_EXPLOSIONAREA, target = true },
 }
 
 monster.defenses = {
@@ -91,8 +91,8 @@ monster.defenses = {
 monster.elements = {
 	{ type = COMBAT_PHYSICALDAMAGE, percent = 0 },
 	{ type = COMBAT_ENERGYDAMAGE, percent = 0 },
-	{ type = COMBAT_EARTHDAMAGE, percent = 20 },
-	{ type = COMBAT_FIREDAMAGE, percent = -5 },
+	{ type = COMBAT_EARTHDAMAGE, percent = 0 },
+	{ type = COMBAT_FIREDAMAGE, percent = 0 },
 	{ type = COMBAT_LIFEDRAIN, percent = 0 },
 	{ type = COMBAT_MANADRAIN, percent = 0 },
 	{ type = COMBAT_DROWNDAMAGE, percent = 0 },
@@ -104,7 +104,7 @@ monster.elements = {
 monster.immunities = {
 	{ type = "paralyze", condition = false },
 	{ type = "outfit", condition = false },
-	{ type = "invisible", condition = true },
+	{ type = "invisible", condition = false },
 	{ type = "bleed", condition = false },
 }
 

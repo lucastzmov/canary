@@ -4,16 +4,16 @@ local NEWHAVEN = Storage.Quest.Ravyria.Newhaven
 local BOOK_OF_WISDOM = 51977
 local LEGION_HELMET = 3374
 
--- The gear drops only once for each character. The Corruptor follows TibiaWiki BR; the split of the Muglex Clan Chief is an estimate.
+-- The gear drops only once for each character. Both lists follow TibiaWiki BR.
 local gear = {
 	["muglex clan chief"] = {
 		storage = NEWHAVEN.ChiefGear,
 		items = {
 			[VOCATION.BASE_ID.KNIGHT] = { 3409, 3372 }, -- steel shield, brass legs
-			[VOCATION.BASE_ID.PALADIN] = { 8095, 3003 }, -- ranger legs, rope
+			[VOCATION.BASE_ID.PALADIN] = { 51760, 8095 }, -- refined bow, ranger legs
 			[VOCATION.BASE_ID.SORCERER] = { 7992, 3059 }, -- mage hat, spellbook
 			[VOCATION.BASE_ID.DRUID] = { 7992, 3059 }, -- mage hat, spellbook
-			[VOCATION.BASE_ID.MONK] = { 3372, 3003 }, -- brass legs, rope
+			[VOCATION.BASE_ID.MONK] = { 51119, 50195 }, -- simple jo staff, harmony amulet
 		},
 	},
 	["the corruptor"] = {

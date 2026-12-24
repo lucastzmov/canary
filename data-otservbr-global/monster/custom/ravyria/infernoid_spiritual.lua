@@ -1,6 +1,8 @@
 local mType = Game.createMonsterType("Infernoid Spiritual")
 local monster = {}
 
+-- Health, experience, armor and resistances from TibiaWiki, which lists no attack: the fire damage and the positions in the Crimson Court are estimates.
+
 monster.description = "an infernoid spiritual"
 monster.experience = 120
 monster.outfit = {
@@ -47,7 +49,7 @@ monster.flags = {
 	attackable = true,
 	hostile = true,
 	convinceable = false,
-	pushable = false,
+	pushable = true,
 	rewardBoss = false,
 	illusionable = false,
 	canPushItems = true,
@@ -86,11 +88,11 @@ monster.attacks = {
 monster.defenses = {
 	defense = 15,
 	armor = 3,
-	mitigation = 0.42,
+	mitigation = 0.20,
 }
 
 monster.elements = {
-	{ type = COMBAT_PHYSICALDAMAGE, percent = 5 },
+	{ type = COMBAT_PHYSICALDAMAGE, percent = 0 },
 	{ type = COMBAT_ENERGYDAMAGE, percent = -10 },
 	{ type = COMBAT_EARTHDAMAGE, percent = 0 },
 	{ type = COMBAT_FIREDAMAGE, percent = 30 },
@@ -99,13 +101,13 @@ monster.elements = {
 	{ type = COMBAT_DROWNDAMAGE, percent = 0 },
 	{ type = COMBAT_ICEDAMAGE, percent = -10 },
 	{ type = COMBAT_HOLYDAMAGE, percent = 0 },
-	{ type = COMBAT_DEATHDAMAGE, percent = 0 },
+	{ type = COMBAT_DEATHDAMAGE, percent = 5 },
 }
 
 monster.immunities = {
-	{ type = "paralyze", condition = true },
+	{ type = "paralyze", condition = false },
 	{ type = "outfit", condition = false },
-	{ type = "invisible", condition = true },
+	{ type = "invisible", condition = false },
 	{ type = "bleed", condition = false },
 }
 
