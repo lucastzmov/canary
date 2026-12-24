@@ -261,7 +261,7 @@ void Map::loadMapCustom(const std::string &mapName, bool loadHouses, bool loadMo
 		g_logger().warn("Failed to load monster custom data");
 	}
 
-	if (loadHouses && !IOMap::loadHousesCustom(this, mapName, customMapIndex)) {
+	if (loadHouses && !IOMap::loadHousesCustom(this, mapName)) {
 		g_logger().warn("Failed to load house custom data");
 	}
 

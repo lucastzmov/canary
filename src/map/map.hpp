@@ -178,10 +178,9 @@ public:
 	Towns towns;
 	Houses houses;
 
-	// Storage made by "loadFromXML" of houses, monsters and npcs for custom maps
+	// Storage made by "loadFromXML" of monsters and npcs for custom maps
 	SpawnsMonster spawnsMonsterCustomMaps[50];
 	SpawnsNpc spawnsNpcCustomMaps[50];
-	Houses housesCustomMaps[50];
 
 private:
 	/**

@@ -139,14 +139,15 @@ public:
 	 * \param map Is the map class
 	 * \returns true if the map custom houses was loaded successfully
 	 */
-	static bool loadHousesCustom(Map* map, const std::string &mapName, int customMapIndex) {
+	static bool loadHousesCustom(Map* map, const std::string &mapName) {
 		if (map->housefile.empty()) {
 			// OTBM file doesn't tell us about the housefile,
 			// Lets guess it is mapname-house.xml.
 			map->housefile = mapName;
 			map->housefile += "-house.xml";
 		}
-		return map->housesCustomMaps[customMapIndex].loadHousesXML(map->housefile);
+		// The house tiles of every map are registered in map->houses
+		return map->houses.loadHousesXML(map->housefile);
 	}
 
 private:

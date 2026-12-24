@@ -1,2 +1,6 @@
 <?xml version="1.0"?>
-<houses />
+<!-- Names, rent, size, beds and town of the client of 15.40. House ids from 10001 on are reserved for the custom maps of Ravyria. -->
+<houses>
+	<house name="Targuna Cottage 1" houseid="10001" entryx="31962" entryy="31911" entryz="7" rent="300000" townid="8" size="89" clientid="101" beds="3" />
+	<house name="Targuna Cottage 2" houseid="10002" entryx="31940" entryy="31890" entryz="7" rent="250000" townid="8" size="68" clientid="102" beds="2" />
+</houses>
