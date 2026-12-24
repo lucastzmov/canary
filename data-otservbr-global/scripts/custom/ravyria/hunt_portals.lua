@@ -1,4 +1,4 @@
--- Portals of hunts of 13.30, 13.40, 15.10, 15.20 and 15.30.
+-- Portals of hunts of 13.30, 13.40, 15.10, 15.20, 15.30 and 15.40.
 -- They have no quest requirement.
 
 -- Teleport items that come from the map without a destination
@@ -21,6 +21,11 @@ local portals = {
 	{ from = Position(33973, 32632, 6), to = Position(34328, 32327, 4) },
 	{ from = Position(33973, 32636, 6), to = Position(34328, 32327, 4) },
 	{ from = Position(33973, 32640, 6), to = Position(34328, 32327, 4) },
+
+	-- Rattica (15.40): way out to the rat hideout, and the Greed Dimension at the west end of the lower floor
+	{ from = Position(32443, 32316, 10), to = Position(32379, 32291, 9) },
+	{ from = Position(32297, 32299, 14), to = Position(32224, 32203, 14) },
+	{ from = Position(32223, 32201, 14), to = Position(32298, 32299, 14) },
 }
 
 local startup = GlobalEvent("HuntPortals")

@@ -1,0 +1,1614 @@
+<?xml version="1.0"?>
+<monsters>
+	<monster centerx="32232" centery="32184" centerz="14" radius="8">
+		<monster name="Greedweaver" x="5" y="4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32232" centery="32200" centerz="14" radius="8">
+		<monster name="Greedweaver" x="-3" y="-8" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="-2" y="-1" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-2" y="3" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="2" y="-3" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="2" y="6" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="4" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="4" y="1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32232" centery="32216" centerz="14" radius="8">
+		<monster name="Greater Greed" x="-8" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-8" y="-4" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="-5" y="2" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="-3" y="-5" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-1" y="2" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="3" y="-1" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="5" y="-6" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="7" y="-1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32232" centery="32232" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-2" y="-8" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="0" y="-3" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="5" y="-5" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="6" y="-1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32248" centery="32184" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-5" y="5" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-1" y="3" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="3" y="0" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="3" y="5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32248" centery="32200" centerz="14" radius="8">
+		<monster name="Greedweaver" x="-8" y="1" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-4" y="-7" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-2" y="-1" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="2" y="-2" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="4" y="-7" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="7" y="-1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32248" centery="32216" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-7" y="6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-5" y="2" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="-3" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-3" y="-4" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-2" y="6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="3" y="-3" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="3" y="6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32248" centery="32232" centerz="14" radius="8">
+		<monster name="Greater Greed" x="-4" y="-6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-1" y="-2" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="4" y="-4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32264" centery="32184" centerz="14" radius="8">
+		<monster name="Greedweaver" x="-8" y="3" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-7" y="-2" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-4" y="7" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-2" y="0" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="4" y="-3" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="4" y="5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32264" centery="32200" centerz="14" radius="8">
+		<monster name="Greedweaver" x="-8" y="7" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="-4" y="3" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-2" y="-5" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="1" y="2" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="3" y="6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="4" y="-2" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="5" y="-6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="5" y="2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32264" centery="32216" centerz="14" radius="8">
+		<monster name="Greater Greed" x="-7" y="-3" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-6" y="6" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-3" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-1" y="4" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="0" y="-1" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="4" y="6" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="5" y="-4" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="7" y="1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32264" centery="32232" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-5" y="-6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="3" y="-5" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="7" y="-6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32280" centery="32184" centerz="14" radius="8">
+		<monster name="Greedweaver" x="-7" y="2" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-3" y="-1" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="1" y="2" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="7" y="4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32280" centery="32200" centerz="14" radius="8">
+		<monster name="Greedweaver" x="-8" y="-2" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-6" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-6" y="2" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-1" y="-7" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-1" y="-2" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-1" y="7" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="5" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="5" y="-2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32280" centery="32216" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-6" y="-5" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-5" y="-1" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-1" y="-5" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="1" y="2" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="3" y="-6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="5" y="4" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="7" y="-3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32280" centery="32232" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-5" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="1" y="-8" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32296" centery="32200" centerz="14" radius="8">
+		<monster name="Greater Greed" x="-7" y="-8" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="-4" y="3" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-3" y="-2" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-2" y="-6" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="0" y="2" z="14" spawntime="90" />
+		<monster name="Greater Greed" x="1" y="6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32296" centery="32216" centerz="14" radius="8">
+		<monster name="Greed Elemental" x="-7" y="1" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-5" y="-8" z="14" spawntime="90" />
+		<monster name="Greed Elemental" x="-5" y="-3" z="14" spawntime="90" />
+		<monster name="Greedweaver" x="-1" y="-5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32312" centery="32296" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="0" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-3" y="-4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="6" y="-5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32312" centery="32312" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="-3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-4" y="6" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-8" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="-2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32312" centery="32328" centerz="14" radius="8">
+		<monster name="Giant Rat" x="-7" y="7" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="-5" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="3" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32312" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-3" y="3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="7" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="3" y="0" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="-2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32280" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-8" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-4" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="4" y="1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32296" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-6" y="0" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="6" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="0" y="-3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32312" centerz="14" radius="8">
+		<monster name="Giant Rat" x="-8" y="-8" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-8" y="-1" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="1" y="2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="-8" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="0" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="7" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32328" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-2" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="-1" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="3" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32328" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-6" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-5" y="-8" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="-4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="-5" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32344" centerz="12" radius="8">
+		<monster name="Giant Rat" x="0" y="-6" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="-2" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="5" y="7" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="2" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-5" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="1" y="3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32328" centery="32360" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="3" y="-8" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="3" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="5" y="-1" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="-8" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32280" centerz="14" radius="8">
+		<monster name="Giant Rat" x="-7" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-3" y="3" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="1" y="3" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="5" y="4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32296" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-6" y="6" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32296" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-7" y="4" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="-3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="-6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="6" y="6" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="-8" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32312" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="6" y="7" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32312" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-5" y="5" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="-3" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="4" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32312" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="-5" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="1" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="5" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="1" y="-2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="-4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32328" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-2" y="-1" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="6" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="-5" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="-1" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32328" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-8" y="7" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-7" y="1" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-3" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="7" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="3" y="6" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32328" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-4" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="-7" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="4" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32344" centerz="10" radius="8">
+		<monster name="Giant Rat" x="1" y="-6" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="0" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="-6" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32344" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-5" y="5" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-5" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-6" y="-7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-5" y="7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="-8" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32360" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-8" y="-5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="-5" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="1" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32360" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-1" y="-3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="-3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32344" centery="32376" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="7" y="-4" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32296" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="3" y="4" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="7" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32296" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-3" y="5" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="3" y="6" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32296" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-6" y="5" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="1" y="2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32312" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-7" y="3" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="-2" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="-5" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32312" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-8" y="-1" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="6" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="-4" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="-4" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32312" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-4" y="-4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="-8" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="4" y="0" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32328" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="-3" y="-5" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="5" y="3" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="-3" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32328" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-8" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-5" y="-1" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="6" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32328" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="-3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-6" y="4" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="-3" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="-6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="4" y="-1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32344" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-6" y="5" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32344" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-8" y="1" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="2" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="-6" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="1" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="-6" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-6" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="6" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="-6" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="0" y="-2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32360" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-1" y="-6" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="-7" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32360" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-7" y="-8" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-1" y="1" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="3" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32360" centerz="14" radius="8">
+		<monster name="Giant Rat" x="-5" y="-6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32360" centery="32376" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-1" y="0" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="0" y="-7" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="-1" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32296" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-7" y="3" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="6" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32296" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32312" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="3" y="-8" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="7" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32312" centerz="12" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="1" y="0" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="-6" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="0" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32312" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="-6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-4" y="-2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="5" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="-5" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32328" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="-7" y="2" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="6" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-3" y="-5" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32328" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-8" y="-5" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-5" y="7" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="-3" y="-7" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="-2" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="2" y="-2" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="6" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32328" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="2" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="7" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="-6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32344" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="-3" y="6" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="-8" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="3" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="7" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="5" y="-1" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32344" centerz="12" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="7" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-3" y="-5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="0" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="-4" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="7" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32344" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-6" y="0" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-6" y="7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-3" y="-7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="2" y="-3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32360" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-3" y="-6" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32360" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-6" y="-4" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="0" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="-1" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="1" y="-6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="-4" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32360" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-6" y="-3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-3" y="5" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="4" y="6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32376" centerz="12" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="-7" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-5" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32376" centery="32376" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="2" y="-6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32296" centerz="10" radius="8">
+		<monster name="Giant Rat" x="0" y="4" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="2" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32312" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-8" y="-1" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-8" y="3" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32312" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-7" y="5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="-1" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="-1" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="3" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32312" centerz="14" radius="8">
+		<monster name="Giant Rat" x="-7" y="-2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-6" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="0" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32328" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="-4" y="-4" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="1" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="-4" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="-3" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32328" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-5" y="6" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="5" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="-8" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32328" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-6" y="-7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="-7" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="1" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="6" y="2" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="-8" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="-2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32344" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-7" y="1" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-6" y="6" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="-8" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-2" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="-8" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="6" y="-2" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32344" centerz="12" radius="8">
+		<monster name="Hoarder Rat" x="0" y="4" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="1" y="-1" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="-6" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="6" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="4" y="-1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32360" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-4" y="-8" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32360" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="-5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32392" centery="32376" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="-6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-2" y="-7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="4" y="-5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32296" centerz="10" radius="8">
+		<monster name="Greedcarrier Rat" x="-5" y="5" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="2" y="4" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32296" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-8" y="4" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="3" y="-2" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="4" y="7" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="-4" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32312" centerz="10" radius="8">
+		<monster name="Giant Rat" x="2" y="6" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32312" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-8" y="-5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-4" y="-6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-1" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="4" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="-5" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32312" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="4" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-1" y="2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="2" y="-3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="6" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32328" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-6" y="-4" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="-8" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32328" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-8" y="-4" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-1" y="-5" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="-8" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="-4" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32328" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="6" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="-7" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-2" y="1" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="1" y="5" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="0" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="-5" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="6" y="4" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="0" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32344" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-7" y="-7" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-2" y="-5" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="-6" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="-5" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="-4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-5" y="2" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-1" y="-4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="1" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="7" y="-4" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="7" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32360" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-8" y="0" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-8" y="6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-3" y="-2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-3" y="4" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="2" y="-3" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="2" y="7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="2" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32408" centery="32376" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-7" y="-5" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-3" y="-5" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32280" centerz="12" radius="8">
+		<monster name="Hoarder Rat" x="-1" y="4" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="3" y="-7" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="3" y="3" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="4" y="-3" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32296" centerz="12" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="3" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="-4" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="0" z="12" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="-7" z="12" spawntime="90" />
+		<monster name="Hoarder Rat" x="5" y="-5" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="7" y="2" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32312" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-5" y="-3" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="0" y="-4" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32312" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-6" y="-8" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-6" y="3" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="0" y="0" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32312" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-7" y="-7" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-6" y="-3" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-8" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-3" y="6" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="3" y="-3" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="3" y="1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="7" y="3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32328" centerz="10" radius="8">
+		<monster name="Giant Rat" x="-8" y="3" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-8" y="7" z="10" spawntime="90" />
+		<monster name="Giant Rat" x="-4" y="4" z="10" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="0" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32328" centerz="11" radius="8">
+		<monster name="Giant Rat" x="6" y="-3" z="11" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32328" centerz="12" radius="8">
+		<monster name="Giant Rat" x="-3" y="-6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-1" y="-2" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32328" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="-2" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-1" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="3" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="6" y="0" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32344" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="-5" y="-6" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="-5" y="5" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="-4" y="0" z="14" spawntime="90" />
+		<monster name="Greedcarrier Rat" x="0" y="-6" z="14" spawntime="90" />
+		<monster name="Giant Rat" x="2" y="1" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32424" centery="32376" centerz="14" radius="8">
+		<monster name="Hoarder Rat" x="2" y="-3" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="32440" centery="32280" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-7" y="5" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32440" centery="32296" centerz="12" radius="8">
+		<monster name="Greedcarrier Rat" x="-5" y="-6" z="12" spawntime="90" />
+		<monster name="Giant Rat" x="-3" y="-2" z="12" spawntime="90" />
+	</monster>
+	<monster centerx="32440" centery="32328" centerz="14" radius="8">
+		<monster name="Greedcarrier Rat" x="-4" y="-1" z="14" spawntime="90" />
+		<monster name="Hoarder Rat" x="0" y="-8" z="14" spawntime="90" />
+	</monster>
+	<monster centerx="33992" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-1" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="0" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="3" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="33992" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="0" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="5" y="0" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-6" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-6" y="6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-7" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-6" y="4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="1" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="0" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="4" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="0" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-1" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-7" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="2" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32936" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-2" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34008" centery="32952" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="7" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32792" centerz="6" radius="8">
+		<monster name="Omega Battler" x="6" y="3" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-6" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-4" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="0" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Battler" x="1" y="6" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="1" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="-3" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="7" y="-7" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-7" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-6" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-3" y="0" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-3" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="2" y="2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-6" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-3" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="6" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="6" y="5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32840" centerz="6" radius="8">
+		<monster name="Omega Battler" x="4" y="3" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-8" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="1" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="2" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-3" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="7" y="0" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="0" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-5" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-6" y="4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="3" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32936" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="1" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34024" centery="32952" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-5" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32760" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-5" y="4" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="3" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32760" centerz="9" radius="8">
+		<monster name="Omega Moonbreaker" x="4" y="4" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32776" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-3" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32776" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-5" y="-6" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-3" y="1" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="1" y="-5" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="4" y="4" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32776" centerz="9" radius="8">
+		<monster name="Omega Moonbreaker" x="-3" y="4" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="0" y="-6" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="5" y="-8" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32792" centerz="6" radius="8">
+		<monster name="Omega Bastion" x="-7" y="-2" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="-7" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-7" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32792" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-3" y="-2" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-1" y="-7" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="3" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32792" centerz="9" radius="8">
+		<monster name="Omega Cinderflayer" x="-8" y="-4" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="-8" y="1" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-4" y="3" z="9" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="1" y="4" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="6" y="5" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Battler" x="-2" y="2" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-8" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32808" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="0" y="6" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="3" y="-4" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32808" centerz="10" radius="8">
+		<monster name="Omega Cinderflayer" x="6" y="5" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32824" centerz="6" radius="8">
+		<monster name="Omega Bulwark" x="3" y="-7" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-5" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="6" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32824" centerz="8" radius="8">
+		<monster name="Omega Rampart" x="-4" y="0" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="2" y="-2" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32824" centerz="10" radius="8">
+		<monster name="Omega Cinderflayer" x="5" y="-7" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-6" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-6" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-5" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-2" y="2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-6" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="0" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-4" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="-8" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-2" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="5" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-5" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32920" centerz="8" radius="8">
+		<monster name="Omega Bulwark" x="-4" y="-2" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32936" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-3" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="7" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32936" centerz="8" radius="8">
+		<monster name="Omega Bastion" x="-4" y="6" z="8" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="0" z="8" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="-6" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34040" centery="32952" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-5" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="5" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32760" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-8" y="4" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-3" y="2" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="3" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="4" y="-4" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32760" centerz="9" radius="8">
+		<monster name="Omega Rampart" x="6" y="2" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32776" centerz="6" radius="8">
+		<monster name="Omega Battler" x="-7" y="4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32776" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-7" y="3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32776" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-8" y="7" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-6" y="3" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-4" y="-7" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="0" y="-8" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32776" centerz="9" radius="8">
+		<monster name="Omega Rampart" x="-8" y="-4" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="-2" y="-5" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="2" y="-3" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32792" centerz="5" radius="8">
+		<monster name="Omega Moonbreaker" x="-5" y="3" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-5" y="7" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="-2" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="2" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="4" y="-2" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="7" y="2" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32792" centerz="6" radius="8">
+		<monster name="Omega Bastion" x="-5" y="5" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="-1" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-6" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="5" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="0" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="3" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="0" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-8" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="3" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32792" centerz="8" radius="8">
+		<monster name="Omega Moonbreaker" x="-7" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-5" y="4" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="-1" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32792" centerz="9" radius="8">
+		<monster name="Omega Moonbreaker" x="-1" y="4" z="9" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="3" y="2" z="9" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="7" y="-2" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Battler" x="-4" y="1" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-7" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="4" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="7" y="-7" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-5" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32808" centerz="9" radius="8">
+		<monster name="Omega Rampart" x="-6" y="-4" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="-3" y="-8" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32808" centerz="10" radius="8">
+		<monster name="Omega Cinderflayer" x="-6" y="3" z="10" spawntime="90" />
+		<monster name="Omega Rampart" x="-3" y="-2" z="10" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="5" y="5" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32824" centerz="6" radius="8">
+		<monster name="Omega Bulwark" x="1" y="-7" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-6" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32824" centerz="9" radius="8">
+		<monster name="Omega Rampart" x="6" y="5" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32824" centerz="10" radius="8">
+		<monster name="Omega Cinderflayer" x="3" y="6" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="2" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32840" centerz="10" radius="8">
+		<monster name="Omega Cinderflayer" x="7" y="-8" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-1" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="2" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-3" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32872" centerz="6" radius="8">
+		<monster name="Omega Bulwark" x="-5" y="3" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="5" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-6" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-8" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-2" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="0" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="2" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="5" y="-8" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32904" centerz="8" radius="8">
+		<monster name="Omega Bastion" x="6" y="6" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-3" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="2" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32920" centerz="8" radius="8">
+		<monster name="Omega Battler" x="2" y="-6" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32936" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32936" centerz="8" radius="8">
+		<monster name="Omega Battler" x="-7" y="1" z="8" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="-6" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32952" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-3" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34056" centery="32968" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-7" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="-8" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32760" centerz="6" radius="8">
+		<monster name="Omega Moonbreaker" x="0" y="4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32760" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-4" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-3" y="2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="-3" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32760" centerz="8" radius="8">
+		<monster name="Omega Rampart" x="-4" y="1" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-2" y="7" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="2" y="5" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32760" centerz="9" radius="8">
+		<monster name="Omega Moonbreaker" x="-6" y="3" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-4" y="7" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="0" y="4" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="4" y="7" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32776" centerz="3" radius="8">
+		<monster name="Omega Rampart" x="-1" y="0" z="3" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="3" y="0" z="3" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="5" y="4" z="3" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32776" centerz="6" radius="8">
+		<monster name="Omega Moonbreaker" x="-3" y="-7" z="6" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="6" y="-8" z="6" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="6" y="-4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32776" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32776" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-6" y="-7" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-5" y="-3" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="3" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="6" y="3" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32776" centerz="9" radius="8">
+		<monster name="Omega Rampart" x="-8" y="-5" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="5" y="-3" z="9" spawntime="90" />
+		<monster name="Omega Rampart" x="5" y="2" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32792" centerz="5" radius="8">
+		<monster name="Omega Cinderflayer" x="-2" y="5" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="2" y="0" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="3" y="4" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32792" centerz="6" radius="8">
+		<monster name="Omega Bastion" x="-5" y="6" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="2" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="0" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="-7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32792" centerz="8" radius="8">
+		<monster name="Omega Rampart" x="-8" y="-5" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-6" y="7" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-5" y="0" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-4" y="-8" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-1" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-1" y="5" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="-8" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="5" y="-3" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="6" y="-8" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="4" radius="8">
+		<monster name="Omega Rampart" x="0" y="-2" z="4" spawntime="90" />
+		<monster name="Omega Rampart" x="6" y="-3" z="4" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="5" radius="8">
+		<monster name="Omega Moonbreaker" x="-3" y="-6" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="-2" y="0" z="5" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="3" y="-5" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="7" y="-6" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-2" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="4" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="-3" y="-4" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="0" y="3" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="6" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="8" radius="8">
+		<monster name="Omega Moonbreaker" x="-8" y="1" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-3" y="-5" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-2" y="1" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="6" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="7" y="2" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="7" y="7" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="9" radius="8">
+		<monster name="Omega Rampart" x="2" y="0" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="6" y="-6" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="6" y="-1" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32808" centerz="10" radius="8">
+		<monster name="Omega Cinderflayer" x="-7" y="7" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-5" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="0" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32824" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="0" y="-3" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="0" y="1" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="7" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="7" y="0" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32824" centerz="9" radius="8">
+		<monster name="Omega Cinderflayer" x="-3" y="5" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="-6" z="9" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="3" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32824" centerz="10" radius="8">
+		<monster name="Omega Moonbreaker" x="-7" y="0" z="10" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-3" y="-1" z="10" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-5" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="2" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="-2" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32856" centerz="6" radius="8">
+		<monster name="Omega Rampart" x="7" y="-3" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="3" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32872" centerz="6" radius="8">
+		<monster name="Omega Bastion" x="2" y="-4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-7" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-2" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-2" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="0" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32904" centerz="8" radius="8">
+		<monster name="Omega Battler" x="-3" y="0" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="2" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32936" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-7" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-3" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34072" centery="32952" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-4" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32760" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32760" centerz="8" radius="8">
+		<monster name="Omega Moonbreaker" x="-5" y="3" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="2" y="0" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="3" y="4" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32776" centerz="6" radius="8">
+		<monster name="Omega Cinderflayer" x="-4" y="2" z="6" spawntime="90" />
+		<monster name="Omega Rampart" x="-3" y="-1" z="6" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="0" y="6" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32776" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32776" centerz="8" radius="8">
+		<monster name="Omega Cinderflayer" x="-7" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-3" y="-6" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="-8" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="3" y="2" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="5" y="-7" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32776" centerz="9" radius="8">
+		<monster name="Omega Cinderflayer" x="-7" y="-8" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32792" centerz="4" radius="8">
+		<monster name="Omega Rampart" x="2" y="4" z="4" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32792" centerz="5" radius="8">
+		<monster name="Omega Cinderflayer" x="-8" y="1" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="-8" y="6" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-3" y="1" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="0" y="5" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="1" y="-1" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="5" y="1" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="5" y="5" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32792" centerz="6" radius="8">
+		<monster name="Omega Cinderflayer" x="4" y="-6" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-6" y="3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-5" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="3" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32792" centerz="8" radius="8">
+		<monster name="Omega Moonbreaker" x="-7" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-6" y="-8" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="-2" y="2" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-1" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="4" y="3" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32792" centerz="9" radius="8">
+		<monster name="Omega Moonbreaker" x="-5" y="7" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32808" centerz="4" radius="8">
+		<monster name="Omega Rampart" x="-4" y="-6" z="4" spawntime="90" />
+		<monster name="Omega Rampart" x="1" y="-7" z="4" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32808" centerz="5" radius="8">
+		<monster name="Omega Cinderflayer" x="-4" y="-7" z="5" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-2" y="2" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="1" y="-7" z="5" spawntime="90" />
+		<monster name="Omega Rampart" x="5" y="-6" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Bulwark" x="-5" y="3" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="-2" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="-4" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="5" y="3" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-5" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32808" centerz="8" radius="8">
+		<monster name="Omega Moonbreaker" x="-1" y="0" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="0" y="7" z="8" spawntime="90" />
+		<monster name="Omega Rampart" x="4" y="-6" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32808" centerz="9" radius="8">
+		<monster name="Omega Cinderflayer" x="-6" y="-5" z="9" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32824" centerz="6" radius="8">
+		<monster name="Omega Battler" x="7" y="-7" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-6" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-6" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32824" centerz="8" radius="8">
+		<monster name="Omega Rampart" x="-5" y="-4" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-3" y="1" z="8" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="3" y="-2" z="8" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="0" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="3" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="-8" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32856" centerz="6" radius="8">
+		<monster name="Omega Rampart" x="-4" y="4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-6" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="1" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="5" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-8" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-4" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="0" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="1" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-7" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-3" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="1" y="3" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="1" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="2" y="0" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34088" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-7" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32776" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-7" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-6" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-2" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32792" centerz="5" radius="8">
+		<monster name="Omega Cinderflayer" x="-6" y="1" z="5" spawntime="90" />
+		<monster name="Omega Moonbreaker" x="-5" y="5" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32792" centerz="6" radius="8">
+		<monster name="Omega Bastion" x="-2" y="-4" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="1" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="5" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32808" centerz="5" radius="8">
+		<monster name="Omega Cinderflayer" x="-6" y="-3" z="5" spawntime="90" />
+		<monster name="Omega Cinderflayer" x="-2" y="-5" z="5" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Battler" x="-4" y="4" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-1" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="7" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="4" y="3" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="6" y="-1" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-6" y="-4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32824" centerz="6" radius="8">
+		<monster name="Omega Battler" x="-5" y="-8" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="-5" y="7" z="6" spawntime="90" />
+		<monster name="Omega Bulwark" x="-4" y="3" z="6" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="-5" z="6" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="-4" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-6" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-5" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="0" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="1" y="7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="7" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-1" y="-5" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="2" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-6" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="2" y="4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="7" y="6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-6" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-4" y="-6" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="4" y="-5" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-5" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-4" y="-1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="3" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-8" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-4" y="3" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-1" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="0" y="6" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="4" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34104" centery="32920" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="2" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="3" y="0" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32792" centerz="7" radius="8">
+		<monster name="Omega Bulwark" x="-7" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-3" y="2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="1" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32808" centerz="6" radius="8">
+		<monster name="Omega Bulwark" x="-8" y="-8" z="6" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32808" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-4" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32824" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-5" y="-6" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32840" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-8" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-4" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-3" y="-7" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32856" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-5" y="7" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="-2" y="1" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="-1" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="3" y="-2" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="7" y="-8" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="7" y="-1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32872" centerz="7" radius="8">
+		<monster name="Omega Battler" x="-2" y="2" z="7" spawntime="90" />
+		<monster name="Omega Bulwark" x="1" y="-7" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="1" y="-3" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="6" y="4" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32888" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-5" y="5" z="7" spawntime="90" />
+		<monster name="Omega Bastion" x="0" y="1" z="7" spawntime="90" />
+	</monster>
+	<monster centerx="34120" centery="32904" centerz="7" radius="8">
+		<monster name="Omega Bastion" x="-6" y="-4" z="7" spawntime="90" />
+		<monster name="Omega Battler" x="-2" y="-2" z="7" spawntime="90" />
+	</monster>
+</monsters>
