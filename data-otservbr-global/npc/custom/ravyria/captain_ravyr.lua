@@ -64,8 +64,9 @@ addTravelKeyword("thalassara", 200, Position(34010, 32476, 6))
 addTravelKeyword("isle of ada", 200, Position(33875, 32249, 7))
 addTravelKeyword("onyx massif", 200, Position(34097, 32936, 6))
 addTravelKeyword("rattica", 200, Position(32441, 32317, 10))
+addTravelKeyword("targuna", 110, Position(31974, 31893, 6))
 
-local where = "I sail to {Podzilla}, {Thalassara}, the {Isle of Ada}, the {Onyx Massif} and {Rattica}. I also {trade} what the beasts of the last two leave behind."
+local where = "I sail to {Podzilla}, {Thalassara}, the {Isle of Ada}, the {Onyx Massif}, {Rattica} and {Targuna}. I also {trade} what the beasts of the Onyx Massif and Rattica leave behind."
 keywordHandler:addKeyword({ "sail" }, StdModule.say, { npcHandler = npcHandler, text = where })
 keywordHandler:addKeyword({ "passage" }, StdModule.say, { npcHandler = npcHandler, text = where })
 keywordHandler:addKeyword({ "job" }, StdModule.say, { npcHandler = npcHandler, text = where })
