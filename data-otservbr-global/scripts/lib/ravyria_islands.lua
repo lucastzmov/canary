@@ -33,6 +33,8 @@ Storage.Quest.Ravyria = {
 		ManaPotionsChest = 48226,
 		SilverAmuletChest = 48227,
 		HeraldCatalyst = 48228,
+		StashItem = 48229, -- tasks: 1 = to do, 2 = done
+		TakeFromStash = 48230,
 	},
 }
 
@@ -219,6 +221,28 @@ local quests = {
 				states = {
 					[1] = 'Task: Withdraw gold from your bank account\nTalk to Adrian, the banker on Targuna, and type "withdraw" and the amount.',
 					[2] = "You successfully withdrew gold from your bank account.",
+				},
+			},
+			[7] = {
+				name = "Stash an item",
+				storageId = TARGUNA.StashItem,
+				missionId = 11117,
+				startValue = 1,
+				endValue = 2,
+				states = {
+					[1] = 'Task: Stash an item\nStand next to a locker in the depot in the center of Targuna.\nRight-click an item in your backpack and choose "Stow" or "Stow all items of this type".',
+					[2] = "You successfully stashed an item.",
+				},
+			},
+			[8] = {
+				name = "Take an item from your stash",
+				storageId = TARGUNA.TakeFromStash,
+				missionId = 11118,
+				startValue = 1,
+				endValue = 2,
+				states = {
+					[1] = "Task: Take an item from your stash\nOpen a locker in the depot in the center of Targuna, go to your stash and choose the item that you want to withdraw.",
+					[2] = "You successfully took an item from your stash.",
 				},
 			},
 		},

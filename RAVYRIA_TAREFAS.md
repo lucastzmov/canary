@@ -17,7 +17,6 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 - [ ] Atualizar o servidor da VPS com a correção da sala do Brain Head (`850b6b08`)
 - [ ] Update 15.40: quests e bosses. Ratlantis só tem o mapa
 - [ ] Update 15.40: ajustar ataques, loot e posição dos monstros, que hoje são estimativas
-- [ ] Targuna: tarefas de stash e NPC Hector
 - [ ] Newhaven e Targuna: conferir dano e loot do Muglex Clan Chief e a posição dos Infernoid Spiritual, que são estimativas
 
 ## Falta testar no jogo
@@ -30,11 +29,13 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 - [ ] Executioner's Throw não acerta quem lançou a magia
 - [ ] Soulpit: a onda avança com um summon vivo
 - [ ] Comprar as casas de Targuna, usar as portas e colocar camas (o mapa não traz as camas prontas)
+- [ ] Tarefas de stash de Targuna e a loja do Hector The Mentor
 
 ## Feito
 
 ### 24/12/2026
 
+- [x] Targuna: tarefas de guardar e tirar um item do stash, e o NPC Hector The Mentor no acampamento a leste de Thais
 - [x] Targuna: as duas casas (Targuna Cottage 1 e 2) podem ser compradas. O servidor passou a carregar as casas dos mapas custom
 - [x] Cada mapa do Ravyria tem o próprio arquivo de zonas, para corrigir o erro da sala do Brain Head (`850b6b08`)
 - [x] Newhaven e Targuna: novo começo do jogo, com mapas, NPCs, monstros, quests e barcos (`03f48cb5`)

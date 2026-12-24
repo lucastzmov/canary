@@ -60,7 +60,7 @@ stepIn({
 	end
 	player:setStorageValue(TARGUNA.Arrival, 1)
 	player:sendTutorial(13)
-	for _, storage in ipairs({ TARGUNA.Questline, TARGUNA.AncientEnemy, TARGUNA.DailyReward, TARGUNA.DepositGold, TARGUNA.WithdrawGold }) do
+	for _, storage in ipairs({ TARGUNA.Questline, TARGUNA.AncientEnemy, TARGUNA.DailyReward, TARGUNA.DepositGold, TARGUNA.WithdrawGold, TARGUNA.StashItem, TARGUNA.TakeFromStash }) do
 		RavyriaIslands.raiseStorage(player, storage, 1)
 	end
 end)
