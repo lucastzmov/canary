@@ -14,7 +14,6 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 
 ## A fazer
 
-- [ ] Atualizar o servidor da VPS com a correção da sala do Brain Head (`850b6b08`)
 - [ ] Banner's Return: valores estimados por falta de fonte. São eles a vida e os ataques do Banner's Nemesis e dos ajudantes, o dano do Onyx Beast, o efeito de cada Scorch Level, a chance dos orbes, a ilha do Ashen Beast e a aparência dos NPCs
 - [ ] Update 15.40: falta fonte para a posição dos outros monstros, para o Frenzy (Omega Battler e Giant Rat), para o suporte de armas do Omega Moonbreaker e para os ataques do Greed Elemental
 - [ ] Targuna: posição e dano de fogo dos Infernoid Spiritual continuam estimados. A TibiaWiki só diz que ficam no Crimson Court
@@ -42,11 +41,13 @@ Decidido que não é para agora.
 - [ ] Dano dos monstros da 15.40, principalmente Greater Greed e os Builders
 - [ ] Quest dos ratos: percorrer com um personagem de verdade e dizer se os bosses estão fortes ou fracos demais
 - [ ] Quest Banner's Return: percorrer com um personagem de verdade e dizer se o Onyx Beast e o Banner's Nemesis estão fortes ou fracos demais
+- [ ] Sala do Brain Head: conferir no jogo se o erro sumiu
 
 ## Feito
 
 ### 24/12/2026
 
+- [x] Servidor da VPS atualizado e recompilado, com a correção da sala do Brain Head (`850b6b08`) e as quests da 15.40
 - [x] Quests da 15.40: os arquivos com os dados das quests podem ser carregados em qualquer ordem. Na VPS elas não carregavam por causa disso
 - [x] Update 15.40: quest Banner's Return do início ao fim, com as pistas em Bounac, os orbes do templo, o Red Gullet (Scorch Level, Blood Cinders, anéis, loja da Ash Sentry) e o boss Banner's Nemesis com escolha de dificuldade
 - [x] Update 15.40: quest dos ratos (I Smell a Rat) do início ao fim, com o Walton em Thais, Ratlantis, o labirinto e os bosses Ratasha, Rathilda, Rathena, Rattila e The Greedking
