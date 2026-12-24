@@ -15,6 +15,20 @@ Storage.Quest.Ravyria.SmellARat = {
 	Reward = 48248, -- treasure room that waits for the player: 1 to 3 = hex
 }
 
+Storage.Quest.Ravyria.BannersReturn = {
+	Questline = 48251,
+	-- 1 = has the key from Onfroi, 2 = investigates for Captain Banner, 3 = the culprit is known, 4 = on the way to the Onyx Massif,
+	-- 5 = the ashen temple is awake, 6 = 25 Builders defeated, 7 = Boson defeated together with Captain Banner, 8 = finished
+	Mission = 48252,
+	Clues = 48253, -- bits: Gaultier, plan, location, Kesar, Onfroi
+	Builders = 48254,
+	Orbs = 48255, -- bits: water, fire, wind, earth
+	Scheme = 48256, -- 1 = looks for the plans of Boson, 2 = finished
+	SchemeClues = 48257, -- bits: Unholy Book, Torn Book, Parchment
+	Scorch = 48258, -- steps above Scorch Level 1 (0 to 3)
+	Charges = 48259, -- agony charges for the Blood Onyx Core
+}
+
 RavyriaQuests1540 = {}
 local Quests1540 = RavyriaQuests1540
 
@@ -43,6 +57,7 @@ local function currency(key, name)
 end
 
 Quests1540.greedMarks = currency("greed-marks", "Greed Marks")
+Quests1540.bloodCinders = currency("blood-cinders", "Blood Cinders")
 
 function Quests1540.value(player, storage)
 	return math.max(player:getStorageValue(storage), 0)
@@ -210,6 +225,87 @@ Quests1540.addToLog({
 				[9] = "The three aristocrats are defeated. The portal behind the throne leads to Rattila and The Greedking.",
 				[10] = "The Greedking is defeated. Tell Walton in the Hushwell Asylum that the rats have other worries now.",
 				[11] = "Walton knows what happened under Thais. He prefers to stay where he is.",
+			},
+		},
+	},
+})
+
+local BANNER = Storage.Quest.Ravyria.BannersReturn
+
+-- One of the five clues about the culprit. The last one leads to the next mission. Returns false when it is not needed.
+function Quests1540.bannerClue(player, index, text)
+	if player:getStorageValue(BANNER.Mission) ~= 2 or not Quests1540.mark(player, BANNER.Clues, index) then
+		return false
+	end
+	Quests1540.message(player, text)
+	if Quests1540.countMarks(player, BANNER.Clues) == 5 then
+		player:setStorageValue(BANNER.Mission, 3)
+	end
+	return true
+end
+
+Quests1540.addToLog({
+	name = "Banner's Return",
+	startStorageId = BANNER.Questline,
+	startStorageValue = 1,
+	missions = {
+		[1] = {
+			name = "The Lost Captain",
+			storageId = BANNER.Mission,
+			missionId = 11202,
+			startValue = 1,
+			endValue = 8,
+			states = {
+				[1] = "Onfroi gave you the key to a hideout below a house in Bounac. Captain Banner should be there. Ask how you can join the search for the truth.",
+				[2] = function(player)
+					local function state(index)
+						return bit.band(Quests1540.value(player, BANNER.Clues), bit.lshift(1, index - 1)) ~= 0 and 1 or 0
+					end
+					return string.format(
+						"Captain Banner wants to know who destroyed the Green Lancers.\n\nLieutenant Gaultier in the Hushwell Asylum: %d/1.\nPerpetrator's Plan, in a laboratory behind a cracked wall under Bounac: %d/1.\nPerpetrator's Location, an inscription in the Bloodfire Gorge on the Isle of Ada: %d/1.\nPerpetrator's Identity, from Kesar The Younger and then from Onfroi: %d/2.",
+						state(1),
+						state(2),
+						state(3),
+						state(4) + state(5)
+					)
+				end,
+				[3] = "The name of the culprit is Boson. Tell Captain Banner in the hideout in Bounac.",
+				[4] = function(player)
+					local orbs = Quests1540.value(player, BANNER.Orbs)
+					return string.format(
+						"Angler sails to the Onyx Massif. The Ash Sentry in the ashen temple needs the orbs of water and fire.\n\nAngler can fish for jellyfish that carry the orb of water. The empty orb of fire lies in an ornate case above the stairs in the west of the temple; ten bodies of Fire Elementals charge it.\n\nPlaced a watery orb in the ashen temple: %d/1.\nPlaced a fiery orb in the ashen temple: %d/1.\n\nThen ask the Ash Sentry for its behest.",
+						orbs % 2,
+						math.floor(orbs / 2) % 2
+					)
+				end,
+				[5] = function(player)
+					return string.format(
+						"The ashen temple is awake. Weaken the citadel of Boson: defeat the Omega Cinderflayers, Moonbreakers and Ramparts of the Darkfire Gorge.\n\nBuilders defeated: %d/25.",
+						Quests1540.value(player, BANNER.Builders)
+					)
+				end,
+				[6] = function(player)
+					return string.format(
+						"The way to Boson is open. The pedestal in the north of the Red Gullet only accepts those who reached Scorch Level 4.\n\nEvery victory in the Red Gullet gives you 3 charges. With 150 charges the Blood Onyx Core calls an Onyx Beast, and its defeat raises the level.\n\nScorch Level: %d/4.\nCharges: %d/150.\n\nCaptain Banner has to survive the fight against Boson.",
+						Quests1540.value(player, BANNER.Scorch) + 1,
+						Quests1540.value(player, BANNER.Charges)
+					)
+				end,
+				[7] = "Boson is defeated and Captain Banner lives. Talk to the captain at the entrance of the Onyx Massif about the strike.",
+				[8] = "The Green Lancers are avenged and the name of Captain Banner is clean.",
+			},
+		},
+		[2] = {
+			name = "Boson's Scheme",
+			storageId = BANNER.Scheme,
+			missionId = 11203,
+			startValue = 1,
+			endValue = 2,
+			states = {
+				[1] = function(player)
+					return string.format("Captain Banner looks for notes about the scheme of Boson. They are hidden in chests and ashes in the Darkfire Gorge.\n\nNotes found: %d/3.", Quests1540.countMarks(player, BANNER.SchemeClues))
+				end,
+				[2] = "Captain Banner has all the notes about the scheme of Boson.",
 			},
 		},
 	},

@@ -88821,5 +88821,144 @@ Granted by TibiaGoals.com"/>
 			<attribute key="slot" value="backpack"/>
 		</attribute>
 	</item>
+	<!-- RAVYRIA: items of the quest Banner's Return (15.40). Names from the client, attributes from TibiaWiki BR. The second id of a ring is the active one. -->
+	<item id="55236" article="a" name="draining ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="stopduration" value="1"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="description" value="Its power awakens only when worn within the Red Gullet."/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55237" article="a" name="draining ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="lifeleechchance" value="100"/>
+		<attribute key="lifeleechamount" value="1000"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="showAttributes" value="1"/>
+		<attribute key="duration" value="3600"/>
+		<attribute key="decayTo" value="0"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55242" article="a" name="siphoning ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="stopduration" value="1"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="description" value="Its power awakens only when worn within the Red Gullet."/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55243" article="a" name="siphoning ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="manaleechchance" value="100"/>
+		<attribute key="manaleechamount" value="500"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="showAttributes" value="1"/>
+		<attribute key="duration" value="3600"/>
+		<attribute key="decayTo" value="0"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55244" article="a" name="rending ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="stopduration" value="1"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="description" value="Its power awakens only when worn within the Red Gullet."/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55245" article="a" name="rending ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="criticalhitchance" value="200"/>
+		<attribute key="criticalhitdamage" value="2000"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="showAttributes" value="1"/>
+		<attribute key="duration" value="3600"/>
+		<attribute key="decayTo" value="0"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55555" article="a" name="warding ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="stopduration" value="1"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="description" value="Its power awakens only when worn within the Red Gullet."/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55556" article="a" name="warding ring of the gullet">
+		<attribute key="primarytype" value="rings"/>
+		<attribute key="absorbpercentphysical" value="5"/>
+		<attribute key="absorbpercentfire" value="5"/>
+		<attribute key="absorbpercentearth" value="5"/>
+		<attribute key="absorbpercentenergy" value="5"/>
+		<attribute key="absorbpercentice" value="5"/>
+		<attribute key="absorbpercentholy" value="5"/>
+		<attribute key="absorbpercentdeath" value="5"/>
+		<attribute key="showduration" value="1"/>
+		<attribute key="showAttributes" value="1"/>
+		<attribute key="duration" value="3600"/>
+		<attribute key="decayTo" value="0"/>
+		<attribute key="weight" value="95"/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="ring"/>
+			<attribute key="level" value="300"/>
+		</attribute>
+	</item>
+	<item id="55246" article="a" name="volcanic charge">
+		<attribute key="weight" value="800"/>
+		<attribute key="description" value="Its mechanism functions only within the Red Gullet."/>
+	</item>
+	<item id="55251" name="dark shackles">
+		<attribute key="weight" value="400"/>
+		<attribute key="description" value="Its mechanism functions only within the Red Gullet."/>
+	</item>
+	<item id="55338" article="an" name="omega seal"/>
+	<item id="55339" name="blood onyx"/>
+	<item id="55340" article="a" name="blood onyx core"/>
+	<item id="55412" article="an" name="onyx turmaline"/>
+	<item id="55549" article="an" name="omega weapon rack"/>
+	<item id="55550" article="an" name="omega sepulture"/>
+	<item id="55551" article="an" name="omega knight chess piece"/>
+	<item id="55552" article="an" name="incandescent anvil"/>
+	<item id="55553" article="an" name="omega knight glove"/>
+	<item id="55554" article="a" name="black flag"/>
+	<item id="55777" article="an" name="earthen orb nestled in dark soil">
+		<attribute key="description" value="The orb seems connected to the life force of the Onyx Massif. It is currently unstable."/>
+	</item>
+	<item id="55778" article="a" name="floaty orb resting in bright rock">
+		<attribute key="description" value="The orb seems connected to the life force of the Onyx Massif. It is currently unstable."/>
+	</item>
+	<item id="55779" article="a" name="watery orb embedded in cold stone">
+		<attribute key="description" value="The orb seems connected to the life force of the Onyx Massif. It is currently unstable."/>
+	</item>
+	<item id="55780" article="a" name="fiery orb encased in blood onyx">
+		<attribute key="description" value="The orb seems connected to the life force of the Onyx Massif. It is currently unstable."/>
+	</item>
+	<item id="55824" article="an" name="empty orb encased in blood onyx">
+		<attribute key="description" value="The orb seems connected to the life force of the Onyx Massif."/>
+	</item>
 	<!-- RAVYRIA: end -->
 </items>

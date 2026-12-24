@@ -24,4 +24,28 @@
 	<npc centerx="32438" centery="32316" centerz="10" radius="1">
 		<npc name="Greed Monger" x="0" y="0" z="10" spawntime="60" />
 	</npc>
+	<npc centerx="32428" centery="32489" centerz="5" radius="1">
+		<npc name="Onfroi" x="0" y="0" z="5" spawntime="60" />
+	</npc>
+	<npc centerx="32392" centery="32461" centerz="8" radius="1">
+		<npc name="Incognito Captain Banner" x="0" y="0" z="8" spawntime="60" />
+	</npc>
+	<npc centerx="32572" centery="32051" centerz="6" radius="1">
+		<npc name="Lieutenant Gaultier" x="0" y="0" z="6" spawntime="60" />
+	</npc>
+	<npc centerx="32365" centery="32478" centerz="2" radius="1">
+		<npc name="Kesar The Younger" x="0" y="0" z="2" spawntime="60" />
+	</npc>
+	<npc centerx="34087" centery="32934" centerz="7" radius="1">
+		<npc name="Rogue Captain Banner" x="0" y="0" z="7" spawntime="60" />
+	</npc>
+	<npc centerx="34059" centery="32828" centerz="7" radius="1">
+		<npc name="Rogue Captain Banner" x="0" y="0" z="7" spawntime="60" />
+	</npc>
+	<npc centerx="34057" centery="32895" centerz="5" radius="1">
+		<npc name="Ash Sentry" x="0" y="0" z="5" spawntime="60" />
+	</npc>
+	<npc centerx="33999" centery="32879" centerz="7" radius="1">
+		<npc name="Angler" x="0" y="0" z="7" spawntime="60" />
+	</npc>
 </npcs>

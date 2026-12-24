@@ -15,17 +15,18 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 ## A fazer
 
 - [ ] Atualizar o servidor da VPS com a correção da sala do Brain Head (`850b6b08`)
-- [ ] Update 15.40: quest Banner's Return e o boss dela
+- [ ] Banner's Return: valores estimados por falta de fonte. São eles a vida e os ataques do Banner's Nemesis e dos ajudantes, o dano do Onyx Beast, o efeito de cada Scorch Level, a chance dos orbes, a ilha do Ashen Beast e a aparência dos NPCs
 - [ ] Update 15.40: falta fonte para a posição dos outros monstros, para o Frenzy (Omega Battler e Giant Rat), para o suporte de armas do Omega Moonbreaker e para os ataques do Greed Elemental
 - [ ] Targuna: posição e dano de fogo dos Infernoid Spiritual continuam estimados. A TibiaWiki só diz que ficam no Crimson Court
+- [ ] Quest dos ratos: valores estimados por falta de fonte. São eles o dano e a chance dos ataques dos bosses, qual portal é da Ratasha e qual é da Rathena, o tempo de 10 minutos e os animais de Ratlantis, a velocidade do gato e as moedas do labirinto, e o lugar do Greed Monger
+- [ ] Quest dos ratos: faltam os prêmios de montaria e roupa (chaves do ratmobile, piece of ratwear) e os itens rodent quiver e plasma ring. A conquista Never Enough não existe nos dados do client
+- [ ] Banner's Return: faltam a roupa Omega Knight, a conversa opcional com a Captain Marie-Denise Banner e a conquista Last of Xenom's Men, que não existe nos dados do client. O portão dos 25 Builders só vale para entrar no boss, porque as hunts continuam abertas
 
 ## Para o futuro
 
 Decidido que não é para agora.
 
 - [ ] Sons da 15.40: o Tibia inteiro com som. Fica para bem mais adiante, por decisão do Lucas em 24/12/2026
-- [ ] Quest dos ratos: valores estimados por falta de fonte. São eles o dano e a chance dos ataques dos bosses, qual portal é da Ratasha e qual é da Rathena, o tempo de 10 minutos e os animais de Ratlantis, a velocidade do gato e as moedas do labirinto, e o lugar do Greed Monger
-- [ ] Quest dos ratos: faltam os prêmios de montaria e roupa (chaves do ratmobile, piece of ratwear) e os itens rodent quiver e plasma ring. A conquista Never Enough não existe nos dados do client
 
 ## Falta testar no jogo
 
@@ -40,11 +41,13 @@ Decidido que não é para agora.
 - [ ] Tarefas de stash de Targuna e a loja do Hector The Mentor
 - [ ] Dano dos monstros da 15.40, principalmente Greater Greed e os Builders
 - [ ] Quest dos ratos: percorrer com um personagem de verdade e dizer se os bosses estão fortes ou fracos demais
+- [ ] Quest Banner's Return: percorrer com um personagem de verdade e dizer se o Onyx Beast e o Banner's Nemesis estão fortes ou fracos demais
 
 ## Feito
 
 ### 24/12/2026
 
+- [x] Update 15.40: quest Banner's Return do início ao fim, com as pistas em Bounac, os orbes do templo, o Red Gullet (Scorch Level, Blood Cinders, anéis, loja da Ash Sentry) e o boss Banner's Nemesis com escolha de dificuldade
 - [x] Update 15.40: quest dos ratos (I Smell a Rat) do início ao fim, com o Walton em Thais, Ratlantis, o labirinto e os bosses Ratasha, Rathilda, Rathena, Rattila e The Greedking
 - [x] Update 15.40: ataques e resistências dos monstros conforme a TibiaWiki, e os sete Builders nos telhados da Darkfire Gorge
 - [x] Newhaven e Targuna: dano, resistências e loot do Muglex Clan Chief e resistências do Infernoid Spiritual conforme a TibiaWiki

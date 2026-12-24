@@ -3,8 +3,8 @@
 -- boss. raceId 2902 e lookType 1992 do staticdata do client 15.40.
 -- Archfoe, espera de 20 h e dificuldade ajustavel confirmadas em 2026-12-21; loot de estatisticas da comunidade.
 -- ASSUMED(15.40): vida, experiencia, ataques, defesas, velocidade e corpo (nenhuma fonte lida traz os valores).
--- As pecas "corrupted moonsilver" entram no pity "so ate o 1o drop" (regra do forum oficial). Os textos da janela por
--- nivel ainda faltam, e a sala fica no Red Gullet, que nao esta no mapa.
+-- As pecas "corrupted moonsilver" entram no pity "so ate o 1o drop" (regra do forum oficial). A luta, a sala e os textos da
+-- janela por nivel ficam em scripts/custom/ravyria/banner_nemesis.lua.
 local mType = Game.createMonsterType("Banner's Nemesis")
 local monster = {}
 
@@ -97,6 +97,8 @@ monster.loot = {
 	{ id = 5887, chance = 17000 }, -- piece of royal steel
 	{ name = "strong mana potion", chance = 17000, minCount = 10, maxCount = 18 },
 	{ name = "ultimate health potion", chance = 17000, minCount = 10, maxCount = 16 },
+	{ id = 55776, chance = 5000 }, -- blueprint for an omega knight helmet (nivel 10+)
+	{ id = 53695, chance = 2000 }, -- lunar ascension orb (nivel 15+)
 	{ id = 55131, chance = 1000 }, -- corrupted moonsilver sabatons
 	{ id = 55132, chance = 1000 }, -- corrupted moonsilver scorchsteps
 	{ id = 55228, chance = 1000 }, -- corrupted moonsilver footwraps
@@ -104,11 +106,11 @@ monster.loot = {
 	{ id = 55230, chance = 1000 }, -- corrupted moonsilver ashstrider
 }
 
--- ASSUMED(15.40): a wiki nao publica os ataques; resistencia a terra sugere criatura de terra.
+-- Tipos de dano (fisico, fogo e morte) pela TibiaWiki BR, lida em 2026-12-24. ASSUMED(15.40): formas, valores e chances.
 monster.attacks = {
 	{ name = "melee", interval = 2000, chance = 100, minDamage = -1300, maxDamage = -3200 },
-	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_EARTHDAMAGE, minDamage = -1600, maxDamage = -2500, radius = 3, effect = CONST_ME_SMALLPLANTS, target = false },
-	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_EARTHDAMAGE, minDamage = -1400, maxDamage = -2300, range = 7, radius = 2, shootEffect = CONST_ANI_EARTH, effect = CONST_ME_SMALLPLANTS, target = true },
+	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_FIREDAMAGE, minDamage = -1600, maxDamage = -2500, radius = 3, effect = CONST_ME_HITBYFIRE, target = false },
+	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_DEATHDAMAGE, minDamage = -1400, maxDamage = -2300, range = 7, radius = 2, shootEffect = CONST_ANI_SUDDENDEATH, effect = CONST_ME_MORTAREA, target = true },
 	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_PHYSICALDAMAGE, minDamage = -1500, maxDamage = -2600, length = 5, spread = 0, effect = CONST_ME_EXPLOSIONHIT, target = false },
 }
 
