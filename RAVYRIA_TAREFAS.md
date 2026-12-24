@@ -19,6 +19,12 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 - [ ] Update 15.40: falta fonte para a posição dos outros monstros, para o Frenzy (Omega Battler e Giant Rat), para o suporte de armas do Omega Moonbreaker e para os ataques do Greed Elemental
 - [ ] Targuna: posição e dano de fogo dos Infernoid Spiritual continuam estimados. A TibiaWiki só diz que ficam no Crimson Court
 
+## Para o futuro
+
+Decidido que não é para agora.
+
+- [ ] Sons da 15.40: o Tibia inteiro com som. Fica para bem mais adiante, por decisão do Lucas em 24/12/2026
+
 ## Falta testar no jogo
 
 - [ ] Personagem novo nasce em Newhaven e vê a janela de vocação
