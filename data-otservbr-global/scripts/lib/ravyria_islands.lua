@@ -2,40 +2,40 @@
 -- New characters start in Newhaven, sail to Targuna at level 8 and from there to Thais.
 
 -- Storages 48201 - 48240 are reserved for these islands
-Storage.Quest.Ravyria = {
-	Newhaven = {
-		Questline = 48201,
-		StarterItems = 48202,
-		HuntingHint = 48203, -- 1 = still to be shown
-		ProtectTheVillage = 48204, -- 1 = hunting, 2 = rewarded
-		MuglexKills = 48205,
-		LostWisdom = 48206, -- 1 = looking for the book, 2 = rewarded
-		LegionHelmet = 48207, -- 1 = heard about Arfan, 2 = helmet found
-		ChiefGear = 48208, -- 1 = already dropped
-		CorruptorGear = 48209, -- 1 = already dropped
-	},
-	Targuna = {
-		Questline = 48211,
-		Arrival = 48212,
-		AncientEnemy = 48213, -- 1 = informed, 2 = hunting the commander, 3 = told Lizzie, 4 = rewarded by Camilla
-		CommanderKilled = 48214,
-		CamillaReward = 48215,
-		Treasure = 48216, -- 1 = may ride Matilda, 2 = in Aragonia, 3 = Morla gave the map, 4 = spot marked, 5 = treasure taken
-		PirateKills = 48217,
-		Eggs = 48218,
-		TreasureExperience = 48219,
-		BurningHeart = 48220, -- 1 = portal open, 2 = briefed, 3 = Herald defeated, 4 = turnips received, 5 = ram tamed
-		HeraldKilled = 48221,
-		Turnips = 48222,
-		DailyReward = 48223, -- tasks: 1 = to do, 2 = done
-		DepositGold = 48224,
-		WithdrawGold = 48225,
-		ManaPotionsChest = 48226,
-		SilverAmuletChest = 48227,
-		HeraldCatalyst = 48228,
-		StashItem = 48229, -- tasks: 1 = to do, 2 = done
-		TakeFromStash = 48230,
-	},
+-- The server loads the files of this folder in any order, so every one of them creates the table that they share
+Storage.Quest.Ravyria = Storage.Quest.Ravyria or {}
+Storage.Quest.Ravyria.Newhaven = {
+	Questline = 48201,
+	StarterItems = 48202,
+	HuntingHint = 48203, -- 1 = still to be shown
+	ProtectTheVillage = 48204, -- 1 = hunting, 2 = rewarded
+	MuglexKills = 48205,
+	LostWisdom = 48206, -- 1 = looking for the book, 2 = rewarded
+	LegionHelmet = 48207, -- 1 = heard about Arfan, 2 = helmet found
+	ChiefGear = 48208, -- 1 = already dropped
+	CorruptorGear = 48209, -- 1 = already dropped
+}
+Storage.Quest.Ravyria.Targuna = {
+	Questline = 48211,
+	Arrival = 48212,
+	AncientEnemy = 48213, -- 1 = informed, 2 = hunting the commander, 3 = told Lizzie, 4 = rewarded by Camilla
+	CommanderKilled = 48214,
+	CamillaReward = 48215,
+	Treasure = 48216, -- 1 = may ride Matilda, 2 = in Aragonia, 3 = Morla gave the map, 4 = spot marked, 5 = treasure taken
+	PirateKills = 48217,
+	Eggs = 48218,
+	TreasureExperience = 48219,
+	BurningHeart = 48220, -- 1 = portal open, 2 = briefed, 3 = Herald defeated, 4 = turnips received, 5 = ram tamed
+	HeraldKilled = 48221,
+	Turnips = 48222,
+	DailyReward = 48223, -- tasks: 1 = to do, 2 = done
+	DepositGold = 48224,
+	WithdrawGold = 48225,
+	ManaPotionsChest = 48226,
+	SilverAmuletChest = 48227,
+	HeraldCatalyst = 48228,
+	StashItem = 48229, -- tasks: 1 = to do, 2 = done
+	TakeFromStash = 48230,
 }
 
 local NEWHAVEN = Storage.Quest.Ravyria.Newhaven

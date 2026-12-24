@@ -2,6 +2,8 @@
 -- custom/ravyria folders. The hunting grounds themselves stay open for everyone.
 
 -- Storages 48241 - 48300 are reserved for these quests
+-- The server loads the files of this folder in any order, so every one of them creates the table that they share
+Storage.Quest.Ravyria = Storage.Quest.Ravyria or {}
 Storage.Quest.Ravyria.SmellARat = {
 	Questline = 48241,
 	-- 1 = heard about Rattica, 2 = three musks gathered, 3 = scent completed, 4 = door open, 5 = all Ratvice pieces, 6 = has the potion,

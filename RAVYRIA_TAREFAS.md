@@ -47,6 +47,7 @@ Decidido que não é para agora.
 
 ### 24/12/2026
 
+- [x] Quests da 15.40: os arquivos com os dados das quests podem ser carregados em qualquer ordem. Na VPS elas não carregavam por causa disso
 - [x] Update 15.40: quest Banner's Return do início ao fim, com as pistas em Bounac, os orbes do templo, o Red Gullet (Scorch Level, Blood Cinders, anéis, loja da Ash Sentry) e o boss Banner's Nemesis com escolha de dificuldade
 - [x] Update 15.40: quest dos ratos (I Smell a Rat) do início ao fim, com o Walton em Thais, Ratlantis, o labirinto e os bosses Ratasha, Rathilda, Rathena, Rattila e The Greedking
 - [x] Update 15.40: ataques e resistências dos monstros conforme a TibiaWiki, e os sete Builders nos telhados da Darkfire Gorge
