@@ -1,4 +1,4 @@
--- Takes players to Rattica (15.40). No quest requirement and no greed marks.
+-- Takes players to Rattica (15.40). No quest requirement and no greed marks. The lever beside him leads into the labyrinth.
 local internalNpcName = "Ratcket"
 local npcType = Game.createNpcType(internalNpcName)
 local npcConfig = {}
@@ -56,8 +56,9 @@ local rattica = Position(32441, 32317, 10)
 local travelKeyword = keywordHandler:addKeyword({ "passage" }, StdModule.say, { npcHandler = npcHandler, text = "Do you want to travel to Rattica right now?" })
 travelKeyword:addChildKeyword({ "yes" }, StdModule.travel, { npcHandler = npcHandler, premium = false, cost = 0, destination = rattica })
 travelKeyword:addChildKeyword({ "no" }, StdModule.say, { npcHandler = npcHandler, text = "More cheese for me.", reset = true })
+keywordHandler:addKeyword({ "labyrinth" }, StdModule.say, { npcHandler = npcHandler, text = "Pull the lever and run! Take the coins on the floor, avoid the fire and the plants, and do not let the cat catch you. You have four minutes." })
 
-npcHandler:setMessage(MESSAGE_GREET, "No need for violence, human. I am just a humble businessrat. Do you need a {passage}?")
+npcHandler:setMessage(MESSAGE_GREET, "No need for violence, human. I am just a humble businessrat. Do you need a {passage}, or do you dare to enter the {labyrinth}?")
 npcHandler:setMessage(MESSAGE_FAREWELL, "Stay greedy!")
 npcHandler:setMessage(MESSAGE_WALKAWAY, "Stay greedy!")
 

@@ -88722,5 +88722,104 @@ Granted by TibiaGoals.com"/>
 	<item id="51784" article="a" name="glowing sign"/>
 	<item id="51785" article="a" name="glowing sign"/>
 	<item id="53439" article="a" name="lonely ram"/>
+	<!-- RAVYRIA: items of the quest I Smell a Rat (15.40). Weights are estimates. -->
+	<item id="54769" article="a" name="musk catcher">
+		<attribute key="weight" value="150"/>
+		<attribute key="description" value="It catches the scent of living rats."/>
+	</item>
+	<item id="55379" article="a" name="cheese of rot">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55380" article="a" name="cheese of pestilence">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55381" article="a" name="cheese of plague">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55382" article="a" name="wheel of cheese">
+		<attribute key="weight" value="1000"/>
+		<attribute key="description" value="The Greedking would come back for this."/>
+	</item>
+	<item id="55557" article="an" name="ancient key">
+		<attribute key="weight" value="100"/>
+		<attribute key="description" value="It is covered with algae."/>
+	</item>
+	<item id="55655" article="a" name="red rat">
+		<attribute key="weight" value="300"/>
+	</item>
+	<item id="56178" article="a" name="stack of decorative cheese">
+		<attribute key="weight" value="1500"/>
+	</item>
+	<item id="56179" article="a" name="decorative cheese">
+		<attribute key="weight" value="800"/>
+	</item>
+	<item id="56180" article="a" name="wedge of decorative cheese">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55652" name="Ratasha's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="56022" name="Ratasha's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55653" name="Rathilda's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="56023" name="Rathilda's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55654" name="Rathena's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="56024" name="Rathena's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55855" name="Greedking's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="56025" name="Greedking's bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55856" name="Greedking's equipment bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="56026" name="Greedking's equipment bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55858" name="Greedking's jewel bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="56027" name="Greedking's jewel bag">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55892" name="Greedking's crown">
+		<attribute key="weight" value="1500"/>
+	</item>
+	<item id="55893" name="Greedking's claw">
+		<attribute key="weight" value="500"/>
+	</item>
+	<item id="55894" article="a" name="rat bag">
+		<attribute key="primarytype" value="containers"/>
+		<attribute key="containersize" value="8"/>
+		<attribute key="weight" value="800"/>
+	</item>
+	<item id="55895" article="a" name="rat dusk bag">
+		<attribute key="primarytype" value="containers"/>
+		<attribute key="containersize" value="8"/>
+		<attribute key="weight" value="800"/>
+	</item>
+	<item id="55896" article="a" name="rat pearl bag">
+		<attribute key="primarytype" value="containers"/>
+		<attribute key="containersize" value="8"/>
+		<attribute key="weight" value="800"/>
+	</item>
+	<item id="56183" article="a" name="greed backpack">
+		<attribute key="primarytype" value="containers"/>
+		<attribute key="containersize" value="20"/>
+		<attribute key="weight" value="1800"/>
+		<attribute key="script" value="moveevent">
+			<attribute key="slot" value="backpack"/>
+		</attribute>
+	</item>
 	<!-- RAVYRIA: end -->
 </items>

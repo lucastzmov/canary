@@ -15,7 +15,7 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 ## A fazer
 
 - [ ] Atualizar o servidor da VPS com a correção da sala do Brain Head (`850b6b08`)
-- [ ] Update 15.40: quests e bosses. Ratlantis só tem o mapa
+- [ ] Update 15.40: quest Banner's Return e o boss dela
 - [ ] Update 15.40: falta fonte para a posição dos outros monstros, para o Frenzy (Omega Battler e Giant Rat), para o suporte de armas do Omega Moonbreaker e para os ataques do Greed Elemental
 - [ ] Targuna: posição e dano de fogo dos Infernoid Spiritual continuam estimados. A TibiaWiki só diz que ficam no Crimson Court
 
@@ -24,6 +24,8 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 Decidido que não é para agora.
 
 - [ ] Sons da 15.40: o Tibia inteiro com som. Fica para bem mais adiante, por decisão do Lucas em 24/12/2026
+- [ ] Quest dos ratos: valores estimados por falta de fonte. São eles o dano e a chance dos ataques dos bosses, qual portal é da Ratasha e qual é da Rathena, o tempo de 10 minutos e os animais de Ratlantis, a velocidade do gato e as moedas do labirinto, e o lugar do Greed Monger
+- [ ] Quest dos ratos: faltam os prêmios de montaria e roupa (chaves do ratmobile, piece of ratwear) e os itens rodent quiver e plasma ring. A conquista Never Enough não existe nos dados do client
 
 ## Falta testar no jogo
 
@@ -37,11 +39,13 @@ Decidido que não é para agora.
 - [ ] Comprar as casas de Targuna, usar as portas e colocar camas (o mapa não traz as camas prontas)
 - [ ] Tarefas de stash de Targuna e a loja do Hector The Mentor
 - [ ] Dano dos monstros da 15.40, principalmente Greater Greed e os Builders
+- [ ] Quest dos ratos: percorrer com um personagem de verdade e dizer se os bosses estão fortes ou fracos demais
 
 ## Feito
 
 ### 24/12/2026
 
+- [x] Update 15.40: quest dos ratos (I Smell a Rat) do início ao fim, com o Walton em Thais, Ratlantis, o labirinto e os bosses Ratasha, Rathilda, Rathena, Rattila e The Greedking
 - [x] Update 15.40: ataques e resistências dos monstros conforme a TibiaWiki, e os sete Builders nos telhados da Darkfire Gorge
 - [x] Newhaven e Targuna: dano, resistências e loot do Muglex Clan Chief e resistências do Infernoid Spiritual conforme a TibiaWiki
 - [x] Targuna: tarefas de guardar e tirar um item do stash, e o NPC Hector The Mentor no acampamento a leste de Thais

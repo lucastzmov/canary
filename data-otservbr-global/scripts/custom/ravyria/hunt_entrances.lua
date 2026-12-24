@@ -1,4 +1,4 @@
--- Entrances used by hunts of 13.30, 13.40, 15.10, 15.20 and 15.40: using the object takes the player to the destination.
+-- Entrances used by hunts of 13.30, 13.40, 15.10 and 15.20: using the object takes the player to the destination.
 -- They have no quest requirement.
 local entrances = {
 	-- Iksupan: old temple <-> Waterways, Last Stand, Undercity and Occupied Sanctuary
@@ -27,9 +27,6 @@ local entrances = {
 	-- Asura Citadel: rocks with moon paintings on the way in, tide veil on the way back
 	{ from = Position(33894, 32713, 7), to = Position(33893, 32713, 8), effect = CONST_ME_TELEPORT },
 	{ from = Position(33893, 32714, 8), to = Position(33893, 32713, 7), effect = CONST_ME_TELEPORT },
-
-	-- Rattica: lever of the rat hideout, under the farm of Thais
-	{ from = Position(32378, 32292, 9), to = Position(32441, 32317, 10), effect = CONST_ME_TELEPORT },
 }
 
 -- Isle of Ada: secret passages in the castle walls, crossed from north to south or from south to north
