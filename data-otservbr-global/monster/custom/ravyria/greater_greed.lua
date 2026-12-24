@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Greater Greed")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; the attacks are an estimate.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Greater Greed"
 monster.description = "a greater greed"
@@ -88,16 +88,18 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -550 },
-	{ name = "combat", interval = 2000, chance = 24, type = COMBAT_DEATHDAMAGE, minDamage = -330, maxDamage = -430, radius = 4, effect = CONST_ME_MORTAREA_PURPLE, target = false },
-	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_ICEDAMAGE, minDamage = -320, maxDamage = -420, length = 6, spread = 3, effect = CONST_ME_ICEAREA, target = false },
-	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_LIFEDRAIN, minDamage = -250, maxDamage = -350, range = 5, effect = CONST_ME_PURPLESMOKE, target = true },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -140, maxDamage = -450 },
+	{ name = "combat", interval = 2000, chance = 22, type = COMBAT_HOLYDAMAGE, minDamage = -200, maxDamage = -280, range = 5, shootEffect = CONST_ANI_SMALLHOLY, effect = CONST_ME_HOLYDAMAGE, target = true }, -- holy strike
+	{ name = "combat", interval = 2000, chance = 14, type = COMBAT_HOLYDAMAGE, minDamage = -300, maxDamage = -500, length = 6, spread = 3, effect = CONST_ME_HOLYAREA, target = false }, -- holy ulus
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_ICEDAMAGE, minDamage = -300, maxDamage = -500, range = 6, radius = 3, shootEffect = CONST_ANI_ICE, effect = CONST_ME_ICEAREA, target = true }, -- ice ball
+	{ name = "greater greed holy chain", interval = 2000, chance = 14, minDamage = -260, maxDamage = -280, target = false },
+	{ name = "greater greed ice chain", interval = 2000, chance = 12, minDamage = -440, maxDamage = -560, target = false },
 }
 
 monster.defenses = {
-	defense = 55,
-	armor = 55,
-	mitigation = 3.50,
+	defense = 40,
+	armor = 40,
+	mitigation = 3.45,
 }
 
 monster.elements = {

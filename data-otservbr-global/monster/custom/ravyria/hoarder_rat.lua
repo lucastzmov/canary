@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Hoarder Rat")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; the attacks are an estimate.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Hoarder Rat"
 monster.description = "a hoarder rat"
@@ -92,9 +92,11 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -380 },
-	{ name = "combat", interval = 2000, chance = 24, type = COMBAT_PHYSICALDAMAGE, minDamage = -190, maxDamage = -280, radius = 3, effect = CONST_ME_BIG_SCRATCH, target = false },
-	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_DEATHDAMAGE, minDamage = -180, maxDamage = -260, length = 5, spread = 3, effect = CONST_ME_MORTAREA, target = false },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -80, maxDamage = -280 },
+	{ name = "combat", interval = 2000, chance = 16, type = COMBAT_PHYSICALDAMAGE, minDamage = -350, maxDamage = -380, length = 5, spread = 3, effect = CONST_ME_BIG_SCRATCH, target = false }, -- physical wave
+	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_ENERGYDAMAGE, minDamage = -310, maxDamage = -370, range = 5, shootEffect = CONST_ANI_ENERGY, effect = CONST_ME_ENERGYHIT, target = true }, -- energy strike
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_ENERGYDAMAGE, minDamage = -270, maxDamage = -310, range = 5, radius = 2, shootEffect = CONST_ANI_ENERGY, effect = CONST_ME_PURPLEENERGY, target = true }, -- energy ball
+	{ name = "combat", interval = 2000, chance = 14, type = COMBAT_ENERGYDAMAGE, minDamage = -360, maxDamage = -380, radius = 4, effect = CONST_ME_ENERGYAREA, target = false }, -- energy circles
 }
 
 monster.defenses = {

@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Omega Bulwark")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; the attacks are an estimate.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Omega Bulwark"
 monster.description = "an omega bulwark"
@@ -90,11 +90,12 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -550 },
-	{ name = "combat", interval = 2000, chance = 22, type = COMBAT_PHYSICALDAMAGE, minDamage = -330, maxDamage = -420, radius = 4, effect = CONST_ME_GROUNDSHAKER, target = false },
-	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_FIREDAMAGE, minDamage = -360, maxDamage = -460, length = 5, spread = 3, effect = CONST_ME_FIREATTACK, target = false },
-	{ name = "combat", interval = 2000, chance = 22, type = COMBAT_PHYSICALDAMAGE, minDamage = -320, maxDamage = -420, range = 5, shootEffect = CONST_ANI_WHIRLWINDSWORD, effect = CONST_ME_DRAWBLOOD, target = true },
-	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_DEATHDAMAGE, minDamage = -300, maxDamage = -400, range = 5, radius = 2, shootEffect = CONST_ANI_SUDDENDEATH, effect = CONST_ME_MORTAREA, target = true },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -180, maxDamage = -540 },
+	{ name = "combat", interval = 2000, chance = 12, type = COMBAT_PHYSICALDAMAGE, minDamage = -800, maxDamage = -1000, range = 2, effect = CONST_ME_HITAREA, target = true }, -- bone strike
+	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_PHYSICALDAMAGE, minDamage = -270, maxDamage = -300, radius = 2, effect = CONST_ME_GROUNDSHAKER, target = false }, -- physical cross
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_EARTHDAMAGE, minDamage = -530, maxDamage = -570, radius = 4, effect = CONST_ME_STONES, target = false }, -- stone shower
+	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_FIREDAMAGE, minDamage = -510, maxDamage = -700, range = 5, shootEffect = CONST_ANI_FIRE, effect = CONST_ME_FIREATTACK, target = true }, -- fire strike
+	{ name = "combat", interval = 2000, chance = 16, type = COMBAT_FIREDAMAGE, minDamage = -570, maxDamage = -650, length = 6, spread = 0, effect = CONST_ME_FIREAREA, target = false }, -- fire beam
 }
 
 monster.defenses = {

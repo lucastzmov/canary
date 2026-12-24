@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Omega Rampart")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; the attacks are an estimate, and so is the loot.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Omega Rampart"
 monster.description = "an omega rampart"
@@ -90,11 +90,12 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -920 },
-	{ name = "combat", interval = 2000, chance = 28, type = COMBAT_FIREDAMAGE, minDamage = -782, maxDamage = -989, range = 6, radius = 3, shootEffect = CONST_ANI_FIRE, effect = CONST_ME_FIREAREA, target = true },
-	{ name = "combat", interval = 2000, chance = 24, type = COMBAT_DEATHDAMAGE, minDamage = -828, maxDamage = -1081, range = 6, shootEffect = CONST_ANI_SUDDENDEATH, effect = CONST_ME_MORTAREA, target = true },
-	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_DEATHDAMAGE, minDamage = -828, maxDamage = -1058, length = 6, spread = 0, effect = CONST_ME_BLACKSMOKE, target = false },
-	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_FIREDAMAGE, minDamage = -759, maxDamage = -966, radius = 4, effect = CONST_ME_EXPLOSIONAREA, target = false },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -350, maxDamage = -1100 },
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_PHYSICALDAMAGE, minDamage = -460, maxDamage = -650, length = 6, spread = 3, effect = CONST_ME_GROUNDSHAKER, target = false }, -- wave
+	{ name = "combat", interval = 2000, chance = 14, type = COMBAT_PHYSICALDAMAGE, minDamage = -1500, maxDamage = -1600, radius = 4, effect = CONST_ME_EXPLOSIONAREA, target = false }, -- physical ball
+	{ name = "combat", interval = 2000, chance = 22, type = COMBAT_FIREDAMAGE, minDamage = -1200, maxDamage = -1350, range = 6, shootEffect = CONST_ANI_FIRE, effect = CONST_ME_FIREATTACK, target = true }, -- fire strike
+	{ name = "combat", interval = 2000, chance = 12, type = COMBAT_FIREDAMAGE, minDamage = -1350, maxDamage = -1600, range = 6, radius = 2, shootEffect = CONST_ANI_FIRE, effect = CONST_ME_FIREAREA, target = true }, -- dragon strike
+	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_DEATHDAMAGE, minDamage = -1150, maxDamage = -1250, range = 6, shootEffect = CONST_ANI_SUDDENDEATH, effect = CONST_ME_MORTAREA, target = true }, -- death strike
 }
 
 monster.defenses = {

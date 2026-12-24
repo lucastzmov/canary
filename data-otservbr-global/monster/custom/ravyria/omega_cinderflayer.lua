@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Omega Cinderflayer")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; the attacks are an estimate, and so is the loot.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Omega Cinderflayer"
 monster.description = "an omega cinderflayer"
@@ -93,11 +93,12 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -1035 },
-	{ name = "combat", interval = 2000, chance = 30, type = COMBAT_FIREDAMAGE, minDamage = -805, maxDamage = -1035, range = 6, shootEffect = CONST_ANI_INFERNALBOLT, effect = CONST_ME_FIREAREA, target = true },
-	{ name = "combat", interval = 2000, chance = 25, type = COMBAT_PHYSICALDAMAGE, minDamage = -805, maxDamage = -1035, range = 6, shootEffect = CONST_ANI_ONYXARROW, effect = CONST_ME_DRAWBLOOD, target = true },
-	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_FIREDAMAGE, minDamage = -690, maxDamage = -920, range = 6, radius = 3, shootEffect = CONST_ANI_FLAMMINGARROW, effect = CONST_ME_FIREATTACK, target = true },
-	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_DEATHDAMAGE, minDamage = -690, maxDamage = -920, range = 6, shootEffect = CONST_ANI_VORTEXBOLT, effect = CONST_ME_MORTAREA, target = true },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -0, maxDamage = -900 },
+	{ name = "combat", interval = 2000, chance = 26, type = COMBAT_PHYSICALDAMAGE, minDamage = -770, maxDamage = -920, range = 6, shootEffect = CONST_ANI_ONYXARROW, effect = CONST_ME_DRAWBLOOD, target = true }, -- physical arrow
+	{ name = "combat", interval = 2000, chance = 6, type = COMBAT_PHYSICALDAMAGE, minDamage = -3000, maxDamage = -3200, range = 6, radius = 1, shootEffect = CONST_ANI_EXPLOSION, effect = CONST_ME_EXPLOSIONAREA, target = true }, -- explosive surprise
+	{ name = "combat", interval = 2000, chance = 16, type = COMBAT_EARTHDAMAGE, minDamage = -1400, maxDamage = -1750, range = 6, radius = 3, shootEffect = CONST_ANI_POISONARROW, effect = CONST_ME_GREEN_RINGS, target = true }, -- poison arrow ball
+	{ name = "combat", interval = 2000, chance = 22, type = COMBAT_FIREDAMAGE, minDamage = -750, maxDamage = -850, range = 6, shootEffect = CONST_ANI_FLAMMINGARROW, effect = CONST_ME_FIREATTACK, target = true }, -- fire strike
+	{ name = "combat", interval = 2000, chance = 16, type = COMBAT_PHYSICALDAMAGE, minDamage = -900, maxDamage = -1100, range = 6, radius = 3, shootEffect = CONST_ANI_ONYXARROW, effect = CONST_ME_DRAWBLOOD, target = true }, -- blood ball, estimate
 }
 
 monster.defenses = {

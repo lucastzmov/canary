@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Greedcarrier Rat")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; the attacks are an estimate.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Greedcarrier Rat"
 monster.description = "a greedcarrier rat"
@@ -91,9 +91,10 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, minDamage = 0, maxDamage = -220 },
-	{ name = "combat", interval = 2000, chance = 28, type = COMBAT_DEATHDAMAGE, minDamage = -160, maxDamage = -230, range = 6, shootEffect = CONST_ANI_SUDDENDEATH, effect = CONST_ME_PURPLESMOKE, target = true },
-	{ name = "combat", interval = 2000, chance = 20, type = COMBAT_ENERGYDAMAGE, minDamage = -150, maxDamage = -220, range = 6, radius = 3, shootEffect = CONST_ANI_ENERGY, effect = CONST_ME_PURPLEENERGY, target = true },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -100, maxDamage = -260 },
+	{ name = "combat", interval = 2000, chance = 16, type = COMBAT_PHYSICALDAMAGE, minDamage = -420, maxDamage = -560, length = 1, spread = 3, effect = CONST_ME_BITE, target = false }, -- front sweep bite
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_DEATHDAMAGE, minDamage = -290, maxDamage = -320, range = 6, radius = 2, shootEffect = CONST_ANI_SUDDENDEATH, effect = CONST_ME_MORTAREA, target = true }, -- death cross
+	{ name = "combat", interval = 2000, chance = 24, type = COMBAT_ENERGYDAMAGE, minDamage = -225, maxDamage = -270, range = 6, shootEffect = CONST_ANI_ENERGY, effect = CONST_ME_ENERGYHIT, target = true }, -- energy strike
 }
 
 monster.defenses = {

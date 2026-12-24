@@ -1,7 +1,7 @@
 local mType = Game.createMonsterType("Greedweaver")
 local monster = {}
 
--- Hunts of 15.40. Health, experience and resistances from TibiaWiki; attacks from TibiaWiki.
+-- Hunts of 15.40. Health, resistances, attacks and their damage from TibiaWiki; the chances and shapes of the attacks are an estimate.
 
 monster.name = "Greedweaver"
 monster.description = "a greedweaver"
@@ -93,12 +93,11 @@ monster.loot = {
 }
 
 monster.attacks = {
-	{ name = "melee", interval = 2000, chance = 100, type = COMBAT_ICEDAMAGE, minDamage = 0, maxDamage = -500 },
-	{ name = "combat", interval = 2000, chance = 40, type = COMBAT_ICEDAMAGE, minDamage = -200, maxDamage = -210, range = 7, shootEffect = CONST_ANI_SNOWBALL, effect = CONST_ME_ICEATTACK, target = true },
-	{ name = "combat", interval = 2000, chance = 30, type = COMBAT_ICEDAMAGE, minDamage = -220, maxDamage = -240, range = 7, radius = 3, shootEffect = CONST_ANI_ICE, effect = CONST_ME_ICEAREA, target = true },
-	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_HOLYDAMAGE, minDamage = -350, maxDamage = -550, radius = 2, effect = CONST_ME_HOLYAREA, target = false },
-	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_PHYSICALDAMAGE, minDamage = -390, maxDamage = -410, length = 5, spread = 3, effect = CONST_ME_SMOKE, target = false },
-	{ name = "combat", interval = 2000, chance = 15, type = COMBAT_PHYSICALDAMAGE, minDamage = -390, maxDamage = -410, radius = 3, effect = CONST_ME_STONES, target = false },
+	{ name = "melee", interval = 2000, chance = 100, minDamage = -330, maxDamage = -360 },
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_PHYSICALDAMAGE, minDamage = -330, maxDamage = -360, radius = 2, effect = CONST_ME_STONES, target = false }, -- mini stone shower
+	{ name = "combat", interval = 2000, chance = 16, type = COMBAT_HOLYDAMAGE, minDamage = -360, maxDamage = -460, range = 6, radius = 2, effect = CONST_ME_HOLYAREA, target = true }, -- holy cross
+	{ name = "combat", interval = 2000, chance = 24, type = COMBAT_ICEDAMAGE, minDamage = -160, maxDamage = -420, range = 7, radius = 3, shootEffect = CONST_ANI_ICE, effect = CONST_ME_ICEAREA, target = true }, -- ice ball
+	{ name = "combat", interval = 2000, chance = 18, type = COMBAT_ICEDAMAGE, minDamage = -290, maxDamage = -430, length = 4, spread = 3, effect = CONST_ME_ICEATTACK, target = false }, -- mini wave
 }
 
 monster.defenses = {
@@ -108,15 +107,15 @@ monster.defenses = {
 }
 
 monster.elements = {
-	{ type = COMBAT_PHYSICALDAMAGE, percent = -5 },
+	{ type = COMBAT_PHYSICALDAMAGE, percent = 0 },
 	{ type = COMBAT_ENERGYDAMAGE, percent = -10 },
-	{ type = COMBAT_EARTHDAMAGE, percent = 25 },
-	{ type = COMBAT_FIREDAMAGE, percent = 25 },
+	{ type = COMBAT_EARTHDAMAGE, percent = 15 },
+	{ type = COMBAT_FIREDAMAGE, percent = 15 },
 	{ type = COMBAT_LIFEDRAIN, percent = 0 },
 	{ type = COMBAT_MANADRAIN, percent = 0 },
 	{ type = COMBAT_DROWNDAMAGE, percent = 0 },
 	{ type = COMBAT_ICEDAMAGE, percent = -15 },
-	{ type = COMBAT_HOLYDAMAGE, percent = 35 },
+	{ type = COMBAT_HOLYDAMAGE, percent = 15 },
 	{ type = COMBAT_DEATHDAMAGE, percent = -10 },
 }
 
