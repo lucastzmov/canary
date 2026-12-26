@@ -88960,5 +88960,13 @@ Granted by TibiaGoals.com"/>
 	<item id="55824" article="an" name="empty orb encased in blood onyx">
 		<attribute key="description" value="The orb seems connected to the life force of the Onyx Massif."/>
 	</item>
+	<!-- RAVYRIA: custom items use ids 64000 to 65499 only, far above the official ids, so Canary or Tibia updates do not replace them. -->
+	<item id="64000" article="a" name="purple wall banner"/>
+	<item id="64001" article="a" name="purple banner"/>
+	<item id="64002" article="a" name="blue banner"/>
+	<item id="64003" article="a" name="purple banner"/>
+	<item id="64004" article="a" name="blue banner"/>
+	<item id="64005" name="purple pennants"/>
+	<item id="64006" name="purple pennants"/>
 	<!-- RAVYRIA: end -->
 </items>
