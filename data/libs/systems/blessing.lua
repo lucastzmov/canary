@@ -235,7 +235,29 @@ Blessings.getInquisitionPrice = function(player)
 
 	local missing = #player:getBlessings(inquifilter, donthavefilter)
 	local totalBlessPrice = Blessings.getBlessingCost(player:getLevel(), false) * missing * Blessings.Config.InquisitonBlessPriceMultiplier
+
+	-- VIP: the two enhanced blessings come with the regular ones, and are only charged when nothing else is missing
+	if player:isVip() then
+		local enhanced = #player:getBlessings(function(b)
+			return b.type == Blessings.Types.ENHANCED
+		end, donthavefilter)
+		if missing == 0 then
+			totalBlessPrice = Blessings.getBlessingCost(player:getLevel(), false, true) * enhanced * Blessings.Config.InquisitonBlessPriceMultiplier
+		end
+		missing = missing + enhanced
+	end
 	return missing, totalBlessPrice
+end
+
+-- Blessings sold by Henricus: the five regular ones, and also the two enhanced ones for VIP accounts
+Blessings.giveInquisitionBlessings = function(player)
+	local vip = player:isVip()
+	for id, blessing in ipairs(Blessings.All) do
+		if (blessing.inquisition or (vip and blessing.type == Blessings.Types.ENHANCED)) and not player:hasBlessing(id) then
+			player:addBlessing(id, 1, Blessings.HistoryType.NPC)
+		end
+	end
+	player:sendBlessStatus()
 end
 
 Blessings.BuyAllBlesses = function(player)

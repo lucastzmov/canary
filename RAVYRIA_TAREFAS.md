@@ -2,7 +2,7 @@
 
 Lista do que já foi feito e do que falta fazer no servidor. O client tem a própria lista, no arquivo de mesmo nome do repositório `kinetix-otc`.
 
-Última atualização: 24/12/2026
+Última atualização: 27/12/2026
 
 ## Como usar
 
@@ -44,6 +44,11 @@ Decidido que não é para agora.
 - [ ] Sala do Brain Head: conferir no jogo se o erro sumiu
 
 ## Feito
+
+### 27/12/2026
+
+- [x] VIP: as armas de exercício continuam sozinhas com a próxima da mochila, e o Henricus dá as 7 bênçãos em vez de 5. O bônus de 10% de experiência é o `vipBonusExp` do `config.lua`
+- [x] Personagem novo nasce no level 8 em Thais, já com a vocação escolhida na criação (site e client). Newhaven e Targuna continuam no mapa
 
 ### 24/12/2026
 

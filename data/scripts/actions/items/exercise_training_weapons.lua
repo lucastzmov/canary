@@ -41,6 +41,32 @@ local exerciseWeaponsTable = {
 
 local dummies = Game.getDummies()
 
+local weaponIds = {}
+for weaponId in pairs(exerciseWeaponsTable) do
+	weaponIds[#weaponIds + 1] = weaponId
+end
+table.sort(weaponIds)
+
+-- VIP: the training goes on with another weapon of the same kind or, without one, of the same skill
+local function findNextWeapon(player, weaponId)
+	if not player:isVip() then
+		return nil
+	end
+	local weapon = player:getItemById(weaponId, true)
+	if weapon then
+		return weapon
+	end
+	for _, id in ipairs(weaponIds) do
+		if exerciseWeaponsTable[id].skill == exerciseWeaponsTable[weaponId].skill then
+			weapon = player:getItemById(id, true)
+			if weapon then
+				return weapon
+			end
+		end
+	end
+	return nil
+end
+
 local function leaveExerciseTraining(playerId, targetItem)
 	if _G.OnExerciseTraining[playerId] then
 		stopEvent(_G.OnExerciseTraining[playerId].event)
@@ -125,9 +151,15 @@ local function exerciseTrainingEvent(playerId, tilePosition, weaponId, dummyId)
 
 	if weapon:getAttribute(ITEM_ATTRIBUTE_CHARGES) <= 0 then
 		weapon:remove(1)
-		player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Your training weapon has disappeared.")
-		leaveExerciseTraining(playerId, targetItem)
-		return false
+		local nextWeapon = findNextWeapon(player, weaponId)
+		if not nextWeapon then
+			player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Your training weapon has disappeared.")
+			leaveExerciseTraining(playerId, targetItem)
+			return false
+		end
+		trainingData.weapon = nextWeapon
+		weaponId = nextWeapon:getId()
+		player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Your training weapon has disappeared. The training goes on with the next one.")
 	end
 
 	local eventSpeedMultiplier = 1

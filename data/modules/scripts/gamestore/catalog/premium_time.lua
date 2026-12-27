@@ -28,6 +28,8 @@ if configManager.getBoolean(configKeys.VIP_SYSTEM_ENABLED) then
 	if vipStayOnline then
 		premiumDescription = premiumDescription .. "&#8226; stay online idle without getting disconnected\n"
 	end
+	premiumDescription = premiumDescription .. "&#8226; exercise weapons start automatically after the previous one is used up\n"
+	premiumDescription = premiumDescription .. "&#8226; all 7 blessings when buying from the Inquisition NPC\n"
 	premiumDescription = premiumDescription .. "\n{usablebyallicon} valid for all characters on this account\n{activated}"
 end
 

@@ -73,7 +73,7 @@ local function creatureSayCallback(npc, creature, type, message)
 		end
 	elseif MsgContains(message, "blessing") or MsgContains(message, "bless") then
 		if player:getStorageValue(Storage.Quest.U8_2.TheInquisitionQuest.Questline) == 25 then --if quest is done
-			npcHandler:say("Do you want to receive the blessing of the inquisition - which means " .. (missing == 5 and "all five available" or missing) .. " blessings - for " .. totalBlessPrice .. " gold?", npc, creature)
+			npcHandler:say("Do you want to receive the blessing of the inquisition - which means " .. (missing == 7 and "all seven available" or missing == 5 and not player:isVip() and "all five available" or missing) .. " blessings - for " .. totalBlessPrice .. " gold?", npc, creature)
 			npcHandler:setTopic(playerId, 7)
 		else
 			npcHandler:say("You cannot get this blessing unless you have completed The Inquisition Quest.", npc, creature)
@@ -265,8 +265,8 @@ local function creatureSayCallback(npc, creature, type, message)
 			if missing == 0 then
 				npcHandler:say("You already have been blessed!", npc, creature)
 			elseif player:removeMoneyBank(totalBlessPrice) then
-				npcHandler:say("You have been blessed by all of five gods!, |PLAYERNAME|.", npc, creature)
-				player:addMissingBless(false, false, Blessings.HistoryType.NPC)
+				npcHandler:say(player:isVip() and "You have received all seven blessings, |PLAYERNAME|." or "You have been blessed by all of five gods!, |PLAYERNAME|.", npc, creature)
+				Blessings.giveInquisitionBlessings(player)
 				player:getPosition():sendMagicEffect(CONST_ME_HOLYAREA)
 			else
 				npcHandler:say("Come back when you have enough money.", npc, creature)
