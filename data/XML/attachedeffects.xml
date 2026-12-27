@@ -6,6 +6,7 @@
 	<aura id="18" name="Crown of Thorns" />
 	<aura id="19" name="Chains of War" />
 	<aura id="20" name="Holy Sun" />
+	<aura id="25" name="Void Tempest" />
 	<!-- shader -->
 	<shader id="1" name="Outfit - Rainbow" />
 	<shader id="2" name="Outfit - Ghost" />
