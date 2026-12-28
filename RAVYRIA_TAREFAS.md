@@ -2,7 +2,7 @@
 
 Lista do que já foi feito e do que falta fazer no servidor. O client tem a própria lista, no arquivo de mesmo nome do repositório `kinetix-otc`.
 
-Última atualização: 27/12/2026
+Última atualização: 28/12/2026
 
 ## Como usar
 
@@ -14,6 +14,7 @@ Lista do que já foi feito e do que falta fazer no servidor. O client tem a pró
 
 ## A fazer
 
+- [ ] Teleports: antes de abrir o servidor, religar o level mínimo (`REQUIRE_LEVEL` no `hunt_teleports.lua` e no `teleports.lua` do client)
 - [ ] Banner's Return: valores estimados por falta de fonte. São eles a vida e os ataques do Banner's Nemesis e dos ajudantes, o dano do Onyx Beast, o efeito de cada Scorch Level, a chance dos orbes, a ilha do Ashen Beast e a aparência dos NPCs
 - [ ] Update 15.40: falta fonte para a posição dos outros monstros, para o Frenzy (Omega Battler e Giant Rat), para o suporte de armas do Omega Moonbreaker e para os ataques do Greed Elemental
 - [ ] Targuna: posição e dano de fogo dos Infernoid Spiritual continuam estimados. A TibiaWiki só diz que ficam no Crimson Court
@@ -29,6 +30,8 @@ Decidido que não é para agora.
 
 ## Falta testar no jogo
 
+- [ ] Teleports: cerca de 55 destinos foram calculados pelos spawns do mapa e ninguém andou neles ainda. Conferir se o lugar de chegada é bom
+- [ ] Teleports: conferir os pontos de chegada dos bosses e quais ainda pedem a quest para começar a luta
 - [ ] Personagem novo nasce em Newhaven e vê a janela de vocação
 - [ ] Hunts da 15.40 e conversa com o Captain Ravyr em Edron e Venore
 - [ ] Pema, Elgar ou Murim: a compra chega na mochila
@@ -44,6 +47,10 @@ Decidido que não é para agora.
 - [ ] Sala do Brain Head: conferir no jogo se o erro sumiu
 
 ## Feito
+
+### 28/12/2026
+
+- [x] Teleports: o servidor leva o jogador para 276 hunts e para a alavanca ou o portal de 116 bosses quando ele pede pela janela do client. O level mínimo está desligado durante os testes (`REQUIRE_LEVEL`), não funciona em combate, não cobra nada e não exige quest (`custom/ravyria/hunt_teleports.lua`)
 
 ### 27/12/2026
 
